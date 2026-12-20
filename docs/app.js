@@ -80,7 +80,7 @@ function draw(){
 }
 function modal(x){
  const close='<button class="small" data-close aria-label="关闭">'+ico('close')+'</button>'
- if(!x){dlg.innerHTML='<div class="line"><h2>关于赛历</h2>'+close+'</div><p>按计算机学院 2025 年推荐竞赛列表整理。原表 47 个编号，其中两项“挑战杯”分别展示。同一竞赛可能有多个赛道或报名阶段。</p><p>报名中表示当前处于公开通知所列时间段。“截止已定”表示尚未核实开放日。只公布截止日期时，当天保留显示至当晚，请提前确认具体时刻。</p><p>报名日历只标注已公布的报名截止日。校选示例、推荐和材料审核时间仅供参考。请以主办方、赛区和本校最新通知为准。</p><p>网页按北京时间自动计算状态，每 5 分钟检查本站数据变化。外部公告需要另行核实。收藏只保存在本浏览器。</p>'}
+ if(!x){dlg.innerHTML='<div class="line"><h2>关于赛历</h2>'+close+'</div><p>按计算机学院 2025 年推荐竞赛列表整理。原表 47 个编号，其中两项“挑战杯”分别展示。同一竞赛可能有多个赛道或报名阶段。</p><p>报名中表示当前处于公开通知所列时间段。“截止已定”表示尚未核实开放日。只公布截止日期时，当天保留显示至当晚，请提前确认具体时刻。</p><p>报名日历只标注已公布的报名截止日。校选示例、推荐和材料审核时间仅供参考。请以主办方、赛区和本校最新通知为准。</p><p>网页按北京时间自动计算状态。在页面打开且可见时，每 5 分钟检查一次数据变化，回到页面时也会检查。只有核实新公告后才会修订日期。收藏只保存在当前设备和浏览器中，换网址后需要重新收藏。</p>'}
  else{
  const when=esc(x.to)+(x.time?' '+esc(x.time):''),link=x.links.filter(l=>/^https?:\/\//i.test(l[1])).map(([t,u])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+esc(t)+'</a>').join('')
  dlg.innerHTML='<div class="line"><div class="meta" style="margin:0">'+pill(x)+' '+esc(x.code)+'</div><div>'+saveBtn(x)+close+'</div></div><h2>'+esc(x.title)+'</h2><div class="track">'+esc(x.track)+'</div><div class="times"><div><span>开始时间</span>'+esc(x.from)+(x.startTime?' '+esc(x.startTime):'')+'</div><div><span>'+(up(x)||x.state==='已截止'?'报名截止':'参考节点')+'</span>'+when+'</div></div><p>'+esc(x.note)+'</p><div class="actions">'+link+'</div><div class="actions">'+(live(x)?'<button data-ics="'+x.id+'">'+ico('calendar')+'添加到日历</button>':'')+'<button data-share="'+x.id+'">'+ico('share')+'分享赛道</button></div><div class="meta">核查于 '+esc(x.verified)+' · 北京时间 · 校内报名可能提前</div>'
