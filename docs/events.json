@@ -1,0 +1,1651 @@
+{
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "c1",
+      "code": "B-24",
+      "title": "全国大学生计算机系统能力大赛",
+      "track": "2026 操作系统设计赛 · 中西部与华南区域赛",
+      "state": "报名期内",
+      "from": "2026-10-10",
+      "to": "2026-12-27",
+      "time": "23:59",
+      "note": "重庆在本赛区。内核实现、功能挑战二选一。须在 12 月 27 日前提交源码和设计文档，建议提前完成。",
+      "links": [
+        [
+          "内核实现赛道",
+          "https://course.educg.net/pages/contest/contest.jsp?contestCID=0&contestID=z0ZUSt-KKQQ&doVisit=true&my=false"
+        ],
+        [
+          "功能挑战赛道",
+          "https://course.educg.net/pages/contest/contest.jsp?contestCID=0&contestID=gR2x_AABPV0&my=false"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c2",
+      "code": "B-34",
+      "title": "全国大学生软件创新大赛",
+      "track": "第 20 届 · 区域赛初赛",
+      "state": "报名期内",
+      "from": "2026-10-30",
+      "to": "2027-01-15",
+      "time": "18:00",
+      "note": "报名和初赛作品同时截止。按学校组队，先确认校内审核时间。",
+      "links": [
+        [
+          "赛事官网",
+          "https://www.swcontest.com.cn/index"
+        ],
+        [
+          "西交大通知",
+          "https://se.xjtu.edu.cn/info/1102/4079.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c3",
+      "code": "B-08",
+      "title": "全国大学生电子商务“创新、创意及创业”挑战赛",
+      "track": "第17届 · 参赛队注册",
+      "state": "报名期内",
+      "from": "2026-11-01",
+      "to": "2027-01-20",
+      "time": null,
+      "note": "队长在官网注册，随后查询学校审核结果。学校备案与学生报名分开。",
+      "links": [
+        [
+          "三创赛官网",
+          "https://www.3chuang.net/"
+        ],
+        [
+          "第17届通知",
+          "https://sites.lynu.edu.cn/dzswxy/info/1065/5726.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c4",
+      "code": "B-11",
+      "title": "全国大学生机器人大赛（CURC）",
+      "track": "第26届 ROBOCON · 预报名",
+      "state": "报名期内",
+      "from": "2026-12-16",
+      "to": "2027-01-31",
+      "time": null,
+      "note": "校队在官网“报名”入口登记。预报名后还要正式报名。",
+      "links": [
+        [
+          "组委会通知",
+          "https://www.robocon.org.cn/sys-nd/141.html"
+        ],
+        [
+          "报名入口",
+          "https://robocon.org.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c5",
+      "code": "B-15",
+      "title": "全国大学生集成电路创新创业大赛",
+      "track": "第11届 · 集创赛",
+      "state": "报名期内",
+      "from": "2026年12月",
+      "to": "2027-03-05",
+      "time": null,
+      "note": "各杯赛软硬件另行申请。初赛作品须在 4 月 1 日前按要求提交。",
+      "links": [
+        [
+          "集创赛日程",
+          "https://www.ciciec.com/h-col-123.html"
+        ],
+        [
+          "集创赛平台",
+          "https://univ.ciciec.com/col.jsp?id=115"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c6",
+      "code": "B-01",
+      "title": "中国高校计算机大赛",
+      "track": "第12届天梯赛 · 普及、AI 辅助编程",
+      "state": "已定截止",
+      "from": "待核实",
+      "to": "2027-03-06",
+      "time": null,
+      "note": "据高校转引的 2027 规程。先联系校队确认选拔和缴费。学院仅将个人奖认定为 B 类，团队奖为 C 类。",
+      "links": [
+        [
+          "高校转引赛程",
+          "https://jxc.gcc.edu.cn/sjjxyxqhz/xsxkjs/ba0de08dd4984d1797f01558022d2a84.htm"
+        ],
+        [
+          "天梯赛规程",
+          "https://gplt.pintia.cn/regulation"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c7",
+      "code": "B-01",
+      "title": "中国高校计算机大赛",
+      "track": "第12届天梯赛 · 独立编程",
+      "state": "已定截止",
+      "from": "待核实",
+      "to": "2027-03-21",
+      "time": null,
+      "note": "据高校转引的 2027 规程。学校可能提前选拔。个人奖为 B 类，团队奖为 C 类。",
+      "links": [
+        [
+          "高校转引赛程",
+          "https://jxc.gcc.edu.cn/sjjxyxqhz/xsxkjs/ba0de08dd4984d1797f01558022d2a84.htm"
+        ],
+        [
+          "天梯赛规程",
+          "https://gplt.pintia.cn/regulation"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c8",
+      "code": "B-11",
+      "title": "全国大学生机器人大赛（CURC）",
+      "track": "第26届 ROBOCON · 正式报名",
+      "state": "已定截止",
+      "from": "未单列",
+      "to": "2027-03-30",
+      "time": null,
+      "note": "中期检查材料同日截止。请先在 1 月 31 日前完成预报名。",
+      "links": [
+        [
+          "组委会通知",
+          "https://www.robocon.org.cn/sys-nd/141.html"
+        ],
+        [
+          "报名入口",
+          "https://robocon.org.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c9",
+      "code": "B-39",
+      "title": "蓝桥杯全国软件和信息技术专业人才大赛",
+      "track": "第18届 · 视觉艺术设计、数字科技创新",
+      "state": "报名期内",
+      "from": "2026-10-08",
+      "to": "2027-04-26",
+      "time": "14:00",
+      "note": "10:00 开始。报名和提交作品同步截止。确认审核通过、缴费到账。",
+      "links": [
+        [
+          "蓝桥杯通知第3页",
+          "https://x-static.lanqiao.cn/upload/202611/courseimg/1e554b54-a50b-449c-a984-809dcad24f80.pdf#page=3"
+        ],
+        [
+          "高校转发通知",
+          "https://www.cupk.edu.cn/szxy/c/2026-11-16/539755.shtml"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c10",
+      "code": "B-39",
+      "title": "蓝桥杯全国软件和信息技术专业人才大赛",
+      "track": "第18届 · “人工智能+”多学科创新应用",
+      "state": "报名期内",
+      "from": "2026-11-20",
+      "to": "2027-04-26",
+      "time": "14:00",
+      "note": "产教融合专项。10:00 开始，报名与作品提交同步截止。",
+      "links": [
+        [
+          "蓝桥杯通知第3页",
+          "https://x-static.lanqiao.cn/upload/202611/courseimg/1e554b54-a50b-449c-a984-809dcad24f80.pdf#page=3"
+        ],
+        [
+          "高校转发通知",
+          "https://www.xxgc.edu.cn/jwb/info/1079/2065.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c11",
+      "code": "A1-01",
+      "title": "中国国际大学生创新大赛",
+      "track": "2026 · 国内参赛系统",
+      "state": "往届参考",
+      "from": "2026-08-10",
+      "to": "2026-09-25",
+      "time": "12:00",
+      "note": "教育部系统开放期。校赛由各校安排，报名须预留校内审核时间。",
+      "links": [
+        [
+          "教育部通知",
+          "https://www.moe.gov.cn/srcsite/A08/s5672/202607/t20260731_1445670.html"
+        ],
+        [
+          "重邮教务处",
+          "https://jw.cqupt.edu.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c12",
+      "code": "A1-02",
+      "title": "“挑战杯”全国大学生课外学术科技作品竞赛",
+      "track": "第20届（2027） · 校内选拔",
+      "state": "待核实",
+      "from": "各校自定",
+      "to": "待核实",
+      "time": null,
+      "note": "已有高校于 2026 年秋冬启动选拔，未查到重邮公开截止日。请尽早联系院团委。",
+      "links": [
+        [
+          "高校选拔示例",
+          "https://youth.cug.edu.cn/info/1123/16159.htm"
+        ],
+        [
+          "重邮团委",
+          "https://tuanwei.cqupt.edu.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c13",
+      "code": "A1-02",
+      "title": "“挑战杯”全国大学生课外学术科技作品竞赛",
+      "track": "第19届（2025） · 省级推报",
+      "state": "推荐参考",
+      "from": "各校自定",
+      "to": "2025-06-30",
+      "time": "日前",
+      "note": "省级团委推报全国决赛的期限。学生需更早参加校赛。",
+      "links": [
+        [
+          "挑战杯通知",
+          "https://old.tiaozhanbei.net/article/15795/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c14",
+      "code": "A1-02",
+      "title": "“挑战杯”中国大学生创业计划竞赛",
+      "track": "第15届（2026） · 校赛选拔",
+      "state": "推荐参考",
+      "from": "各校自定",
+      "to": "2026年5月底前",
+      "time": null,
+      "note": "主办方要求 5 月底前完成校赛、6 月底前完成省赛。个人报名由校团委安排。",
+      "links": [
+        [
+          "挑战杯通知",
+          "https://gaoxiao.tiaozhanbei.net/d1204/article/49690/"
+        ],
+        [
+          "重邮团委",
+          "https://tuanwei.cqupt.edu.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c15",
+      "code": "A2-01",
+      "title": "CCF 推荐 A 类国际学术会议举办的竞赛",
+      "track": "按会议及赛道",
+      "state": "无统一日期",
+      "from": "各赛道自定",
+      "to": "各赛道自定",
+      "time": null,
+      "note": "在 CCF 目录确认会议类别，再查会议官网的 Challenges 或 Competitions。学院要求赛道前三且在对应会议主会发表论文。",
+      "links": [
+        [
+          "CCF",
+          "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c16",
+      "code": "A2-02",
+      "title": "国际大学生程序设计竞赛（ICPC）",
+      "track": "2026 · 亚洲东区网络预选赛",
+      "state": "往届参考",
+      "from": "8月10日发通知",
+      "to": "2026-08-26",
+      "time": "23:59:59",
+      "note": "报名与缴费同日截止。由教练组织，区域赛各站另报。学院认定从亚洲区域赛起算。",
+      "links": [
+        [
+          "ICPC",
+          "https://icpc.pku.edu.cn/tzgg/12450f30353743ccaa302be16a7a1d85.htm"
+        ],
+        [
+          "各站安排",
+          "https://icpc.pku.edu.cn/ssxx/bed2c89264fd4d90b08bc93036051186.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c17",
+      "code": "A2-03",
+      "title": "全国大学生数学建模竞赛",
+      "track": "2026 · 赛区上报全国",
+      "state": "推荐参考",
+      "from": "学校组织",
+      "to": "2026-09-07",
+      "time": "20:00",
+      "note": "由学校报赛区、赛区报全国。学生须按校赛或集训通知提前组队。",
+      "links": [
+        [
+          "组委会通知",
+          "https://www.cmathc.org.cn/cumcm/tzgg/418.html"
+        ],
+        [
+          "重邮教务处",
+          "https://jw.cqupt.edu.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c18",
+      "code": "A2-04",
+      "title": "全国大学生电子设计竞赛",
+      "track": "2025 · 全国赛",
+      "state": "往届参考",
+      "from": "赛区组织",
+      "to": "2025-05-31",
+      "time": null,
+      "note": "全国赛报名汇总期限。2026 年重庆市 TI 杯属地方赛事，未查到 2027 全国赛确定日程。",
+      "links": [
+        [
+          "全国赛通知",
+          "https://www.nuedc-training.com.cn/index/news/details/new_id/330"
+        ],
+        [
+          "重庆市赛说明",
+          "https://dz.cqie.edu.cn/html/10/content/26/04/75984.shtml"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c19",
+      "code": "A2-05",
+      "title": "“中国软件杯”大学生软件设计大赛",
+      "track": "第15届（2026） · 官网报名",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-06-30",
+      "time": null,
+      "note": "两所高校转发的大赛官网原定截止日。未核实全国统一延期。",
+      "links": [
+        [
+          "官网时间转引",
+          "https://jwc.cwxu.edu.cn/info/1094/5837.htm"
+        ],
+        [
+          "西交大通知",
+          "https://se.xjtu.edu.cn/info/1043/3807.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c20",
+      "code": "B-01",
+      "title": "中国高校计算机大赛",
+      "track": "2026 · 网络技术挑战赛",
+      "state": "往届参考",
+      "from": "2026-03-04",
+      "to": "2026-04-14",
+      "time": null,
+      "note": "不同分赛独立报名。学院按个人奖 B 类、团队奖 C 类认定。",
+      "links": [
+        [
+          "竞赛规程",
+          "https://jwc.ustb.edu.cn/docs/2026-04/3a226c8fa31444ada8cc28c67cd16208.pdf#page=9"
+        ],
+        [
+          "大赛入口",
+          "http://www.c4best.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c21",
+      "code": "B-01",
+      "title": "中国高校计算机大赛",
+      "track": "2026 · 嵌入式设计赛",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-05-10",
+      "time": null,
+      "note": "按高校汇总通知。学校可能提前收集材料。",
+      "links": [
+        [
+          "高校汇总通知",
+          "https://www.guit.edu.cn/cxcy/info/1051/1463.htm"
+        ],
+        [
+          "大赛入口",
+          "http://www.c4best.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c22",
+      "code": "B-01",
+      "title": "中国高校计算机大赛",
+      "track": "2026 · AIGC 创新赛应用赛道",
+      "state": "往届参考",
+      "from": "2026-03-16",
+      "to": "2026-05-11",
+      "time": "08:00",
+      "note": "10:00 开始，报名与初赛作品提交同时截止。",
+      "links": [
+        [
+          "高校汇总通知",
+          "https://www.guit.edu.cn/cxcy/info/1051/1463.htm"
+        ],
+        [
+          "大赛入口",
+          "http://www.c4best.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c23",
+      "code": "B-01",
+      "title": "中国高校计算机大赛",
+      "track": "2026 · AIGC 创新赛创作赛道",
+      "state": "往届参考",
+      "from": "2026-03-16",
+      "to": "2026-06-01",
+      "time": "08:00",
+      "note": "10:00 开始，报名与作品提交同时截止。",
+      "links": [
+        [
+          "高校汇总通知",
+          "https://www.guit.edu.cn/cxcy/info/1051/1463.htm"
+        ],
+        [
+          "大赛入口",
+          "http://www.c4best.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c24",
+      "code": "B-01",
+      "title": "中国高校计算机大赛",
+      "track": "2026 · 大数据挑战赛",
+      "state": "往届参考",
+      "from": "2026-03-26",
+      "to": "2026-07-15",
+      "time": "12:00",
+      "note": "10:00 开放，单人也要在系统中组队。",
+      "links": [
+        [
+          "高校汇总通知",
+          "https://www.guit.edu.cn/cxcy/info/1051/1463.htm"
+        ],
+        [
+          "大赛入口",
+          "http://www.c4best.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c73",
+      "code": "B-01",
+      "title": "中国高校计算机大赛",
+      "track": "2026 · 人工智能创意赛",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-07-26",
+      "time": "24:00",
+      "note": "报名及初赛作品同期截止。",
+      "links": [
+        [
+          "高校报名通知",
+          "https://zhxy.nwafu.edu.cn/bksjy/jxdt/2cdebc54228b408f8987ee79778c3714.htm"
+        ],
+        [
+          "大赛入口",
+          "http://www.c4best.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c78",
+      "code": "B-01",
+      "title": "中国高校计算机大赛",
+      "track": "2026 · 移动应用创新赛",
+      "state": "提交参考",
+      "from": "未核实",
+      "to": "6月30日或7月31日",
+      "time": "23:59",
+      "note": "启明、启迪为 6 月 30 日，启航为 7 月 31 日。均为初赛作品提交期限，独立报名截止待核实。",
+      "links": [
+        [
+          "移动赛通知",
+          "https://xk.qust.edu.cn/info/1047/5998.htm"
+        ],
+        [
+          "移动赛官网",
+          "https://www.appcontest.net/home/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c25",
+      "code": "B-02",
+      "title": "全国大学生信息安全竞赛",
+      "track": "第20届 · 创新实践能力赛",
+      "state": "已截止",
+      "from": "未核实",
+      "to": "2026-12-13",
+      "time": "24:00",
+      "note": "长城杯防护赛。12 月 27 日为拟定初赛日，报名已于 13 日截止。",
+      "links": [
+        [
+          "高校转发通知",
+          "https://jwc.czu.edu.cn/info/1137/4369.htm"
+        ],
+        [
+          "竞赛公告",
+          "https://www.ciscn.cn/announcement?page=1"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c26",
+      "code": "B-02",
+      "title": "全国大学生信息安全竞赛",
+      "track": "第19届 · 信息安全作品赛",
+      "state": "往届参考",
+      "from": "2026-05-29",
+      "to": "2026-07-05",
+      "time": null,
+      "note": "第 20 届作品赛报名日期待核实。注意区分作品赛与创新实践能力赛。",
+      "links": [
+        [
+          "作品赛通知",
+          "https://jwc.cugb.edu.cn/c/2026-07-04/853192.shtml"
+        ],
+        [
+          "竞赛公告",
+          "https://www.ciscn.cn/announcement?page=1"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c27",
+      "code": "B-03",
+      "title": "CCF 大学生计算机系统与程序设计竞赛（CCSP）",
+      "track": "2026 · CCSP",
+      "state": "往届参考",
+      "from": "2026-09-09",
+      "to": "2026-10-11",
+      "time": null,
+      "note": "CCSP 与 CSP 认证分别报名，先查参赛条件及学校名额。",
+      "links": [
+        [
+          "CCF",
+          "https://ccsp.ccf.org.cn/ccsp/tzgg/2026-09-09/931080.shtml"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c28",
+      "code": "B-04",
+      "title": "CCF 大数据与计算智能大赛（BDCI）",
+      "track": "2026 · 第14届系列赛",
+      "state": "分题核实",
+      "from": "5月30日起列示",
+      "to": "各题不同",
+      "time": null,
+      "note": "平台总览显示 5 月 30 日至 8 月 30 日。部分赛题另列 6 月 22 日启动，须进入赛题查看报名及组队栏。",
+      "links": [
+        [
+          "息壤系列赛",
+          "https://www.xir.cn/competition/races/BDCI2026/expert"
+        ],
+        [
+          "赛题示例",
+          "https://www.xir.cn/competition/1166"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c29",
+      "code": "B-05",
+      "title": "3S 杯全国大学生物联网技术与应用“三创”大赛",
+      "track": "2026 · 第12届 3S 杯",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-09-10",
+      "time": "21:00",
+      "note": "预报名与作品提交同步截止。与全国大学生物联网设计竞赛分开报名。",
+      "links": [
+        [
+          "凤凰网赛事报道",
+          "https://js.ifeng.com/c/8vvdA6ps0ha"
+        ],
+        [
+          "赛事入口",
+          "https://www.wiotexpo.cn/#/3s"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c30",
+      "code": "B-06",
+      "title": "全国大学生 GIS 应用技能大赛",
+      "track": "2026 · 第15届",
+      "state": "往届参考",
+      "from": "7月发布通知",
+      "to": "2026-09-30",
+      "time": null,
+      "note": "现称高校大学生 GIS 应用技能大赛。学校组队，留意院系遴选。",
+      "links": [
+        [
+          "协会通知转载",
+          "https://npo160689.npoall.com/news/itemid-277109.html"
+        ],
+        [
+          "高校选拔示例",
+          "https://gsee.swjtu.edu.cn/info/1061/33973.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c31",
+      "code": "B-07",
+      "title": "全国大学生智能汽车竞赛",
+      "track": "2026 · 第21届暑期赛",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-06-20",
+      "time": null,
+      "note": "网络报名节点。下一届已有高校在 12 月预选，建议提前联系校队。",
+      "links": [
+        [
+          "高校报名通知",
+          "https://cxcy.sut.edu.cn/info/1098/8542.htm"
+        ],
+        [
+          "组委会报名统计",
+          "https://aiot.csdn.net/6a82cee710ee7a33f29c185a.html"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c32",
+      "code": "B-09",
+      "title": "“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛",
+      "track": "2026 · 英语组校赛",
+      "state": "校选参考",
+      "from": "各校自定",
+      "to": "各校自定",
+      "time": null,
+      "note": "组委会安排 4 至 10 月校赛。原文件列演讲、辩论、写作、阅读，新赛项名称和认定范围需向学院确认。",
+      "links": [
+        [
+          "外研社通知",
+          "https://ucc.fltrp.com/c/2026-04-15/517928.shtml"
+        ],
+        [
+          "校赛说明",
+          "https://ucc.fltrp.com/c/2023-05-30/519108.shtml"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c74",
+      "code": "B-09",
+      "title": "“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛",
+      "track": "第29届 · 英语辩论校选示例",
+      "state": "校选参考",
+      "from": "2026-12-07",
+      "to": "2026-12-15",
+      "time": "12:00",
+      "note": "仅为黄山学院校选。英语辩论单独发通知，重邮的报名日期和学院是否认定需另核。",
+      "links": [
+        [
+          "黄山学院通知",
+          "https://wgy.hsu.edu.cn/5d/04/c640a220420/page.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c33",
+      "code": "B-10",
+      "title": "全国大学生创新创业训练计划年会展示",
+      "track": "2026 · 第19届创新年会",
+      "state": "推荐参考",
+      "from": "校内推荐",
+      "to": "2026-10-30",
+      "time": null,
+      "note": "省级教育部门填报截止。中央部委所属高校为 10 月 23 日。大创立项报名另行安排。",
+      "links": [
+        [
+          "年会官网通知",
+          "https://www.gjcxcy.cn/PublicColumn/Notice/ea09170e-3609-4ca3-9b9d-aaa79fc04d68"
+        ],
+        [
+          "入选后材料通知",
+          "https://www.gjcxcy.cn/PublicColumn/Notice/ea0c0b0e-351f-4c9e-83c4-aedfc92161db"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c34",
+      "code": "B-11",
+      "title": "全国大学生机器人大赛（CURC）",
+      "track": "2027 · RoboMaster 超级对抗赛",
+      "state": "已截止",
+      "from": "2026-10-20",
+      "to": "2026-10-27",
+      "time": "15:00",
+      "note": "15:00 开始，校队报名。与 ROBOCON 分属不同赛项。",
+      "links": [
+        [
+          "机甲大师官网",
+          "https://www.robomaster.com/zh-CN/robo/rm?djifrom=nav"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c35",
+      "code": "B-11",
+      "title": "全国大学生机器人大赛（CURC）",
+      "track": "2027 · RoboMaster 高校联盟赛",
+      "state": "已截止",
+      "from": "2026-10-20",
+      "to": "2026-10-30",
+      "time": "15:00",
+      "note": "15:00 开始，校队报名。",
+      "links": [
+        [
+          "联盟赛官网",
+          "https://www.robomaster.com/zh-CN/robo/college-league?djifrom=rmuc4"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c36",
+      "code": "B-12",
+      "title": "中国机器人大赛暨 RoboCup 机器人世界杯中国赛",
+      "track": "2026 · RoboCup 赛区",
+      "state": "往届参考",
+      "from": "3月发布通知",
+      "to": "2026-03-31",
+      "time": null,
+      "note": "校赛队伍均需注册，晋级推荐同日截止。4 月 15 日为缴费截止。",
+      "links": [
+        [
+          "自动化学会通知",
+          "https://rcccaa.drct-caa.org.cn/image/file/20260316/1773628054652466.pdf#page=5"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c75",
+      "code": "B-12",
+      "title": "中国机器人大赛暨 RoboCup 机器人世界杯中国赛",
+      "track": "2026 · FIRA 小型组",
+      "state": "校选参考",
+      "from": "各校自定",
+      "to": "2026-09-02",
+      "time": "24:00",
+      "note": "仅为四川大学校赛节点。该赛区与 RoboCup 赛区分开发通知。",
+      "links": [
+        [
+          "四川大学示例",
+          "https://jwc.scu.edu.cn/info/1069/10766.htm"
+        ],
+        [
+          "组委会公告",
+          "https://rcccaa.drct-caa.org.cn/article_list.php?xiao=60"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c37",
+      "code": "B-13",
+      "title": "“西门子杯”中国智能制造挑战赛",
+      "track": "2026 · 初赛",
+      "state": "往届参考",
+      "from": "2026-03-01",
+      "to": "2026-05-31",
+      "time": null,
+      "note": "按选定赛项、分赛区报名，校内选拔可能提前。",
+      "links": [
+        [
+          "西门子杯通知",
+          "https://www.siemenscup-cimc.org.cn/joinflow/index"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c38",
+      "code": "B-14",
+      "title": "中国大学生服务外包创新创业大赛",
+      "track": "第17届（2026） · 报名及选题",
+      "state": "往届参考",
+      "from": "2026-02-11",
+      "to": "2026-03-31",
+      "time": "16:00",
+      "note": "由 3 月 20 日延期至 31 日。第 18 届已征集赛题，学生报名时间待核实。",
+      "links": [
+        [
+          "组委会延期公告",
+          "https://www.fwwb.org.cn/attached/file/20260317/20260317145517_439.pdf"
+        ],
+        [
+          "原通知",
+          "https://www.dbappsecurity.com.cn/Upload/file/20260225/20260225095818_3449.pdf#page=4"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c76",
+      "code": "B-14",
+      "title": "中国大学生服务外包创新创业大赛",
+      "track": "第18届 · 学生报名",
+      "state": "待核实",
+      "from": "待核实",
+      "to": "待核实",
+      "time": null,
+      "note": "2026 年 11 月公告面向出题单位。关注官网后续参赛通知。",
+      "links": [
+        [
+          "服创赛官网",
+          "https://www.fwwb.org.cn/"
+        ],
+        [
+          "赛题征集文件",
+          "https://fwwb.org.cn/news/show/666"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c39",
+      "code": "B-16",
+      "title": "华为软件精英挑战赛",
+      "track": "2026 · 软件精英挑战赛",
+      "state": "往届参考",
+      "from": "2026-03-16",
+      "to": "2026-04-09",
+      "time": null,
+      "note": "按学校所在城市选择赛区，学院文件对成渝赛区另有认定规则。",
+      "links": [
+        [
+          "华为云平台",
+          "https://developer.huaweicloud.cn/competition"
+        ],
+        [
+          "高校参赛通知",
+          "https://cse.csu.edu.cn/info/1040/11120.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c40",
+      "code": "B-17",
+      "title": "睿抗机器人开发者大赛（RAICOM）",
+      "track": "2026 · 各赛道",
+      "state": "往届参考",
+      "from": "2026年4月",
+      "to": "2026年7月",
+      "time": null,
+      "note": "按赛道及省区单独定日。部分校内选拔安排在 5 月。",
+      "links": [
+        [
+          "高校赛事安排",
+          "https://jwzx.jhun.edu.cn/7a/48/c7531a227912/pagem.htm"
+        ],
+        [
+          "睿抗官网",
+          "https://www.raicom.com.cn/content.html?cid=306"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c41",
+      "code": "B-18",
+      "title": "全国大学生嵌入式芯片与系统设计竞赛",
+      "track": "2026 · 芯片应用赛道",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-04-20",
+      "time": null,
+      "note": "7 月 9 日 18:00 为作品提交节点。",
+      "links": [
+        [
+          "嵌入式大赛官网",
+          "https://www.socchina.net/wx/home?trackType=2"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c42",
+      "code": "B-18",
+      "title": "全国大学生嵌入式芯片与系统设计竞赛",
+      "track": "2026 · FPGA 创新设计赛道",
+      "state": "往届参考",
+      "from": "2026-07-06",
+      "to": "2026-09-22",
+      "time": "24:00",
+      "note": "作品提交另截止于 11 月 4 日 18:00。",
+      "links": [
+        [
+          "高校报名通知",
+          "https://wdz.qust.edu.cn/info/1055/1203.htm"
+        ],
+        [
+          "赛道说明",
+          "https://dice.xjtu.edu.cn/info/1009/3646.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c43",
+      "code": "B-18",
+      "title": "全国大学生嵌入式芯片与系统设计竞赛",
+      "track": "2026 · 芯片设计赛道",
+      "state": "审核参考",
+      "from": "2026-10-14",
+      "to": "2026-10-30",
+      "time": null,
+      "note": "该时段是报名资格审核期。未核实独立报名截止日，请在审核前咨询。",
+      "links": [
+        [
+          "赛道通知",
+          "https://www.xupt.edu.cn/info/2104/87092.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c44",
+      "code": "B-19",
+      "title": "全国大学生数字媒体科技作品及创意竞赛",
+      "track": "2026 · 第14届",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-10-23",
+      "time": "23:59:59",
+      "note": "报名和作品提交同时截止，队员信息须完成确认。",
+      "links": [
+        [
+          "竞赛官网",
+          "https://cmit.cn/wap/"
+        ],
+        [
+          "高校通知",
+          "https://cxcy.sdut.edu.cn/uploads/ckeditor/202610/01/1790861962_632.pdf#page=7"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c45",
+      "code": "B-20",
+      "title": "全球人工智能技术创新大赛",
+      "track": "GAIIC · 算法挑战赛",
+      "state": "早期参考",
+      "from": "2024-03-26",
+      "to": "2024-06-07",
+      "time": "12:00",
+      "note": "仅查到 2024 算法赛明确窗口，10:00 开放。2025 官网为硬件挑战赛，未核实新届报名日期。",
+      "links": [
+        [
+          "2024赛事资料",
+          "https://www.aitop100.cn/infomation/details/16667.html/"
+        ],
+        [
+          "硬件赛官网",
+          "https://gaiic.caai.cn/robot2025/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c46",
+      "code": "B-21",
+      "title": "iCAN 大学生创新创业大赛",
+      "track": "2026 · 第20届",
+      "state": "往届参考",
+      "from": "2026-04-01",
+      "to": "2026-08-31",
+      "time": null,
+      "note": "按组委会总通知，企业命题与专项赛另查对应通知。",
+      "links": [
+        [
+          "iCAN",
+          "https://www.g-ican.com/news/details?id=234"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c47",
+      "code": "B-22",
+      "title": "华为 ICT 大赛",
+      "track": "第11届 · 中国实践赛",
+      "state": "已截止",
+      "from": "2026-08-31",
+      "to": "2026-10-31",
+      "time": null,
+      "note": "2026—2027 赛季。部分学校提前组织报名，资格赛实验另有期限。",
+      "links": [
+        [
+          "华为云平台",
+          "https://gallery.developer.huaweicloud.com/gallery/competition"
+        ],
+        [
+          "分赛日程",
+          "https://www.swjtuhc.cn/m/html/xxgc/detail/387803"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c48",
+      "code": "B-22",
+      "title": "华为 ICT 大赛",
+      "track": "第11届 · 中国创新赛",
+      "state": "已截止",
+      "from": "2026-08-31",
+      "to": "2026-11-30",
+      "time": null,
+      "note": "2026—2027 赛季。按创新赛要求组队，留意材料提交时间。",
+      "links": [
+        [
+          "分赛日程",
+          "https://www.swjtuhc.cn/m/html/xxgc/detail/387803"
+        ],
+        [
+          "高校通知",
+          "https://dean.xjtu.edu.cn/info/1172/10521.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c49",
+      "code": "B-23",
+      "title": "百度之星·程序设计大赛",
+      "track": "2026 · 第22届省赛两场",
+      "state": "往届参考",
+      "from": "按场报名",
+      "to": "8月23日、9月19日",
+      "time": "开赛前",
+      "note": "两场均 14:00 开赛。不同来源分别写提前 1 小时和 2 小时，建议最迟前一天报名。",
+      "links": [
+        [
+          "高校转发通知",
+          "https://www.czu.cn/2026/0722/c6a176600/page.htm"
+        ],
+        [
+          "吉林大学教师整理",
+          "https://lus-jlu.github.io/astar"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c50",
+      "code": "B-24",
+      "title": "全国大学生计算机系统能力大赛",
+      "track": "2026 · 操作系统设计赛",
+      "state": "往届参考",
+      "from": "2026-03-18",
+      "to": "2026-05-28",
+      "time": null,
+      "note": "大赛下设多个分赛，分别注册。",
+      "links": [
+        [
+          "高校分赛通知",
+          "https://www.cs.xjtu.edu.cn/info/1233/3819.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c51",
+      "code": "B-24",
+      "title": "全国大学生计算机系统能力大赛",
+      "track": "2026 · 智能系统创新设计赛",
+      "state": "往届参考",
+      "from": "2026-03-09",
+      "to": "2026-05-27",
+      "time": null,
+      "note": "小米杯分赛日程。",
+      "links": [
+        [
+          "高校分赛通知",
+          "https://www.cs.xjtu.edu.cn/info/1233/3819.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c52",
+      "code": "B-24",
+      "title": "全国大学生计算机系统能力大赛",
+      "track": "2026 · 编译系统设计赛",
+      "state": "往届参考",
+      "from": "2026-04-20",
+      "to": "2026-05-30",
+      "time": null,
+      "note": "4 月 20 日为赛事启动日，8 月 5 日为初赛作品截止日。",
+      "links": [
+        [
+          "编译赛官网",
+          "https://course.educg.net/pages/contest/contest.jsp?contestCID=0&contestID=1mTsU6jaSZ0&my=false"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c53",
+      "code": "B-25",
+      "title": "全球校园人工智能算法精英大赛",
+      "track": "2026 · 算法应用赛道",
+      "state": "往届参考",
+      "from": "2026-04-28",
+      "to": "2026-10-15",
+      "time": "20:00",
+      "note": "4 月 28 日开放报名。所列截止为赛区制省赛，校赛须在 10 月 10 日前完成。赛马制另通知。",
+      "links": [
+        [
+          "赛道官网",
+          "https://www.aicomp.cn/notice/notice-1/3655.html"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c54",
+      "code": "B-25",
+      "title": "全球校园人工智能算法精英大赛",
+      "track": "2026 · 人工智能+6G 青年创新创业专项赛",
+      "state": "往届参考",
+      "from": "2026-09-28",
+      "to": "2026-11-13",
+      "time": "20:00",
+      "note": "报名与作品提交同步截止。",
+      "links": [
+        [
+          "专项赛官网",
+          "https://www.aicomp.cn/notice/notice-3/5320.html"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c55",
+      "code": "B-26",
+      "title": "CCF 推荐 B 类国际学术会议举办的竞赛",
+      "track": "按会议及赛道",
+      "state": "无统一日期",
+      "from": "各赛道自定",
+      "to": "各赛道自定",
+      "time": null,
+      "note": "按 CCF 目录查 B 类会议，再查官网竞赛页。学院要求赛道前三且在对应会议主会发表论文。",
+      "links": [
+        [
+          "CCF",
+          "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c56",
+      "code": "B-27",
+      "title": "Kaggle 平台举办的竞赛",
+      "track": "按具体比赛",
+      "state": "无统一日期",
+      "from": "各题自定",
+      "to": "各题自定",
+      "time": null,
+      "note": "查看 Timeline 的 Entry Deadline，另查组队和提交期限及时区。学院只认定授予积分和奖牌的赛事金、银牌。",
+      "links": [
+        [
+          "在赛列表",
+          "https://www.kaggle.com/competitions?listOption=active"
+        ],
+        [
+          "时间表示例",
+          "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/overview/timeline"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c57",
+      "code": "B-28",
+      "title": "高校 ICT 产教融合创新大赛",
+      "track": "2026 · 第3届“中国电子杯”",
+      "state": "往届参考",
+      "from": "2026年9月",
+      "to": "2026-10-13",
+      "time": "24:00",
+      "note": "通过校内选拔推荐参加决赛，校内材料可能更早截止。",
+      "links": [
+        [
+          "杭电转发通知",
+          "https://jwc.hdu.edu.cn/2026/0917/c13022a300465/page.htm"
+        ],
+        [
+          "西邮组织通知",
+          "https://xupt.edu.cn/info/2104/86935.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c58",
+      "code": "B-29",
+      "title": "“大唐杯”全国大学生新一代信息通信技术大赛",
+      "track": "信科赛 · 官网常规安排",
+      "state": "常规月份",
+      "from": "每年12月",
+      "to": "次年3月底",
+      "time": null,
+      "note": "官网说明为通常月份。上届高校通知列 2026 年 3 月 10 日截止，新届须查当年通知，勿等到月底。",
+      "links": [
+        [
+          "信科赛官网",
+          "https://dtcup.dtxiaotangren.com/"
+        ],
+        [
+          "上届参赛通知",
+          "https://ele.cdu.edu.cn/info/1062/10769.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c79",
+      "code": "B-29",
+      "title": "“大唐杯”全国大学生新一代信息通信技术大赛",
+      "track": "2026 · 第13届信科赛",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-03-10",
+      "time": null,
+      "note": "学校汇总报名表和费用，具体以所在学校通知为准。",
+      "links": [
+        [
+          "南邮通知",
+          "https://cxcy.njupt.edu.cn/2026/0207/c11336a297030/page.htm"
+        ],
+        [
+          "信科赛官网",
+          "https://dtcup.dtxiaotangren.com/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c59",
+      "code": "B-30",
+      "title": "中国机器人及人工智能大赛",
+      "track": "2026 · 第28届重庆赛区",
+      "state": "往届参考",
+      "from": "2026-03-01",
+      "to": "2026-05-24",
+      "time": null,
+      "note": "全国系统 3 月 1 日开放，各省分设截止日。截止日采用重庆赛区。",
+      "links": [
+        [
+          "重庆市人工智能学会",
+          "https://www.cqaai.cn/article/74.html"
+        ],
+        [
+          "全国通知",
+          "https://craic.aicomp.cn/wp-content/uploads/2026/03/%E3%80%90%E5%9B%BD%E8%B5%9B%E7%BB%84%E5%A7%94%E4%BC%9A%E3%80%91%E5%85%B3%E4%BA%8E%E4%B8%BE%E5%8A%9E%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%85%AB%E5%B1%8A%E4%B8%AD%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8F%8A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E8%B5%9B%E7%9A%84%E9%A2%84%E9%80%9A%E7%9F%A520260131.pdf#page=1"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c60",
+      "code": "B-31",
+      "title": "“学创杯”全国大学生创业综合模拟大赛",
+      "track": "第13届 · 官网注册与校选",
+      "state": "校选参考",
+      "from": "2025-12-15",
+      "to": "学校自定",
+      "time": null,
+      "note": "第 13 届演训活动开放注册后，各校自行选拔。第 14 届已有外校在 2026 年 11 月选拔，重邮时间待核实。",
+      "links": [
+        [
+          "演训活动通知",
+          "https://www.jingsailian.com/news/1621515.html"
+        ],
+        [
+          "下届校选示例",
+          "https://sc.liaodongu.edu.cn/comp/front/comp/info?id=MTAwOC1mMWRiMjc"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c77",
+      "code": "B-31",
+      "title": "“学创杯”全国大学生创业综合模拟大赛",
+      "track": "第14届（2027） · 校选",
+      "state": "待核实",
+      "from": "各校自定",
+      "to": "待核实",
+      "time": null,
+      "note": "辽东学院校赛于 2026 年 11 月 24 至 30 日组队，未核实重邮校选及全国系统日期。",
+      "links": [
+        [
+          "校选示例",
+          "https://sc.liaodongu.edu.cn/comp/front/comp/info?id=MTAwOC1mMWRiMjc"
+        ],
+        [
+          "学创杯官网",
+          "https://www.xcbds.com/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c61",
+      "code": "B-32",
+      "title": "全国大学生物联网设计竞赛",
+      "track": "2026 · 全国报名",
+      "state": "往届参考",
+      "from": "2026-04-01",
+      "to": "2026-06-15",
+      "time": null,
+      "note": "在竞赛官网注册队伍，后续另行提交设计方案和视频。",
+      "links": [
+        [
+          "组委会通知转发",
+          "https://www.shiep.edu.cn/35/0e/c6423a275726/page.htm"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c62",
+      "code": "B-33",
+      "title": "全国大学生信息安全与对抗技术竞赛",
+      "track": "第23届 · 线上挑战赛",
+      "state": "往届参考",
+      "from": "2026-04-24",
+      "to": "2026-05-06",
+      "time": "20:00",
+      "note": "08:00 开放。破阵夺旗、无限擂台和数据安全三个赛项采用同一报名期。",
+      "links": [
+        [
+          "ISCC",
+          "https://www.isclab.org.cn/2026/03/16/2026%E5%B9%B4%E7%AC%AC23%E5%B1%8A%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E4%B8%8E%E5%AF%B9%E6%8A%97%E6%8A%80%E6%9C%AF%E7%AB%9E%E8%B5%9B%E9%80%9A%E7%9F%A5-%E7%BA%BF%E4%B8%8A%E6%8C%91%E6%88%98%E8%B5%9B/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c63",
+      "code": "B-33",
+      "title": "全国大学生信息安全与对抗技术竞赛",
+      "track": "第23届 · 密码安全赛",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-10-23",
+      "time": null,
+      "note": "该赛项单独报名。同届智能安全赛报名月份为 8 至 10 月。",
+      "links": [
+        [
+          "密码安全赛通知",
+          "https://www.isclab.org.cn/2026/09/08/2026%E5%B9%B4%E7%AC%AC23%E5%B1%8A%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E4%B8%8E%E5%AF%B9%E6%8A%97%E6%8A%80%E6%9C%AF%E7%AB%9E%E8%B5%9B%E9%80%9A%E7%9F%A5-%E5%AF%86%E7%A0%81%E5%AE%89%E5%85%A8/"
+        ],
+        [
+          "智能安全赛通知",
+          "https://www.isclab.org.cn/2026/09/04/2026%E5%B9%B4%E7%AC%AC23%E5%B1%8A%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E4%B8%8E%E5%AF%B9%E6%8A%97%E6%8A%80%E6%9C%AF%E7%AB%9E%E8%B5%9B%E9%80%9A%E7%9F%A5-%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c64",
+      "code": "B-35",
+      "title": "全国大学生数学竞赛",
+      "track": "第18届（2026） · 初赛",
+      "state": "往届参考",
+      "from": "按赛区安排",
+      "to": "2026-10-19",
+      "time": "日前",
+      "note": "按所在赛区规定办理。学校收费、资格审查可能提前。",
+      "links": [
+        [
+          "中国数学会通知",
+          "https://www.cmathc.org.cn/tzgg/545.html"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c65",
+      "code": "B-36",
+      "title": "全国高校计算机能力挑战赛",
+      "track": "第8届 · 人工智能挑战赛",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-11-13",
+      "time": null,
+      "note": "区域赛作品须于同日 23:59 前提交。",
+      "links": [
+        [
+          "分赛官网",
+          "https://www.ncccu.org.cn/index/Paper/case1.html"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c66",
+      "code": "B-36",
+      "title": "全国高校计算机能力挑战赛",
+      "track": "第8届 · 数字媒体创新设计赛",
+      "state": "往届参考",
+      "from": "未核实",
+      "to": "2026-11-19",
+      "time": null,
+      "note": "报名和作品提交同步截止。",
+      "links": [
+        [
+          "挑战赛官网",
+          "https://www.ncccu.org.cn/"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c67",
+      "code": "B-36",
+      "title": "全国高校计算机能力挑战赛",
+      "track": "第8届 · Office 高级应用、程序设计",
+      "state": "往届参考",
+      "from": "2026年7月",
+      "to": "2026-11-25",
+      "time": null,
+      "note": "另须于 11 月 27 日 15:00 前完成实名认证。",
+      "links": [
+        [
+          "挑战赛官网",
+          "https://www.ncccu.org.cn/"
+        ],
+        [
+          "启动公告",
+          "https://www.ncccu.org.cn/index.php/index/Cms/content.html?id=409"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c68",
+      "code": "B-37",
+      "title": "新华三杯全国大学生数字技术大赛",
+      "track": "第15届 · 预赛",
+      "state": "往届参考",
+      "from": "2025年12月",
+      "to": "2026-03-31",
+      "time": null,
+      "note": "原 3 月 22 日，后延期至 3 月 31 日。第 16 届日期未核实。",
+      "links": [
+        [
+          "新华三官网",
+          "https://www.h3c.com/cn/pub/2026_Event/h3c_cup2026/"
+        ],
+        [
+          "延期说明",
+          "https://xingxiancn.com/article/39702"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c69",
+      "code": "B-38",
+      "title": "中国大学生计算机设计大赛",
+      "track": "第19届 · 重庆市级赛",
+      "state": "往届参考",
+      "from": "学校组织",
+      "to": "2026-05-03",
+      "time": "日前",
+      "note": "市赛要求在此日前完成网上报名、作品上报及审核。学校管理员负责提交。",
+      "links": [
+        [
+          "重庆高校通知",
+          "https://bdai.cqie.edu.cn/mobiledsj/item.asp?id=75402"
+        ],
+        [
+          "市赛通知第5页",
+          "https://bdai.cqie.edu.cn/upfiles/2026/04/2026041210472942274.pdf#page=5"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c70",
+      "code": "B-39",
+      "title": "蓝桥杯全国软件和信息技术专业人才大赛",
+      "track": "第18届 · 软件、电子、人工智能、鸿蒙应用开发",
+      "state": "已截止",
+      "from": "2026-10-08",
+      "to": "2026-12-18",
+      "time": "14:00",
+      "note": "10:00 开始。切勿套用其他赛道 2027 年 4 月的截止时间。",
+      "links": [
+        [
+          "蓝桥杯通知第3页",
+          "https://x-static.lanqiao.cn/upload/202611/courseimg/1e554b54-a50b-449c-a984-809dcad24f80.pdf#page=3"
+        ],
+        [
+          "高校转发通知",
+          "https://www.cupk.edu.cn/szxy/c/2026-11-16/539755.shtml"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c71",
+      "code": "B-39",
+      "title": "蓝桥杯全国软件和信息技术专业人才大赛",
+      "track": "第18届 · 主视觉与赛事 IP 文创设计",
+      "state": "已截止",
+      "from": "2026-09-08",
+      "to": "2026-11-30",
+      "time": "14:00",
+      "note": "产教融合专项，14:00 开始。报名和作品提交同步截止。",
+      "links": [
+        [
+          "蓝桥杯通知第3页",
+          "https://x-static.lanqiao.cn/upload/202611/courseimg/1e554b54-a50b-449c-a984-809dcad24f80.pdf#page=3"
+        ]
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "c72",
+      "code": "B-40",
+      "title": "全国大学生软件测试大赛",
+      "track": "第11届（2026） · 慕测平台",
+      "state": "往届参考",
+      "from": "2026-09-20",
+      "to": "2026-10-30",
+      "time": "20:00",
+      "note": "按组委会第二轮通知核对。第一轮通知发布于 9 月 18 日，报名于 9 月 20 日开放。",
+      "links": [
+        [
+          "第二轮通知",
+          "https://www.mooctest.org/news/185.html"
+        ],
+        [
+          "大赛通知",
+          "https://www.mooctest.org/news_detail?new_id=184"
+        ]
+      ],
+      "verified": "2026-12-19"
+    }
+  ]
+}

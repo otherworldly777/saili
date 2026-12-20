@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f8fa"><meta name="description" content="查询计算机学科竞赛的报名日期、截止时间、赛道及通知来源。支持收藏比赛和添加到日历。"><title>赛历 · 学科竞赛报名日历</title><link rel="icon" href="logo.svg"><link rel="stylesheet" href="main.css"><script defer src="app.js"></script></head>
+<body><header><div class="wrap bar"><a href="./" class="logo"><img alt="" src="logo.svg">赛历</a><nav><button data-page="all" class="on">竞赛总览</button><button data-page="month">报名日历</button><button data-page="star">我的收藏</button></nav><div class="tools"><button id="help" title="关于赛历" aria-label="关于赛历" data-i="help"></button><button id="share" data-i="share">分享</button></div></div></header>
+<main class="wrap"><section class="hero"><div class="date" id="today"></div><h1>学科竞赛报名日历</h1><div id="summary">正在读取赛程…</div></section>
+<div class="grid"><div class="board">
+<div class="controls"><label class="search"><span data-i="search"></span><input id="q" type="search" placeholder="搜索竞赛、赛道或关键词" aria-label="搜索竞赛"></label>
+<label class="select"><select id="grade" aria-label="竞赛类别"><option value="">全部类别</option><option value="A1">A1 类</option><option value="A2">A2 类</option><option value="B">B 类</option></select><span data-i="down"></span></label>
+<label class="select"><select id="sort" aria-label="排序"><option value="soon">截止时间</option><option value="recent">最近更新</option><option value="rank">学院编号</option></select><span data-i="down"></span></label></div>
+<section class="listbox"><div class="tabs" id="tabs"></div><div id="scope"></div><div id="list" aria-live="polite"></div><div id="more"></div></section></div>
+<aside><section class="card" id="calendar"></section><section class="card focus"><h2 data-i="bell">近期截止</h2><div id="soon"></div></section>
+<div class="info"><span data-i="info"></span><div id="last"></div></div></aside></div>
+<footer>依据计算机学院 2025 年推荐竞赛列表整理 · 非官方信息汇总，校内截止时间请以所在学校通知为准。</footer>
+</main><dialog id="detail"></dialog><div id="toast" role="status"></div></body></html>
