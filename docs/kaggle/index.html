@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101f47"><meta name="description" content="按冲击 Kaggle 银牌的难度和准备时间选择竞赛，比较公开榜首分、银牌线、报名与提交截止时间。">
+<title>银线 · Kaggle 冲银榜</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body><header><div class="wrap top"><a class="brand" href="./"><img src="mark.svg" alt="">银线 <b>Silverline</b></a>
+<nav><button id="criteria" data-icon="info">排名方法</button><button id="favorites" data-icon="star">我的关注 <span id="stars">0</span></button></nav></div></header>
+<main class="wrap">
+<section class="hero"><div class="art" aria-hidden="true"></div><div class="heroIn">
+<div class="eyebrow"><i></i> KAGGLE &nbsp; / &nbsp; SILVER TRACKER</div>
+<h1>Kaggle 冲银榜</h1>
+<div class="intro" id="summary">正在同步公开排行榜…</div>
+<div class="sync"><span id="fresh"></span><span id="stamp">数据加载中</span><span class="divider"></span><span>北京时间每日 08:17 更新</span><button id="reload" aria-label="重新获取最新数据" title="重新获取最新数据" data-icon="refresh"></button></div>
+</div></section>
+<div id="message" role="status"></div>
+<section class="toolbar"><div class="tabs" id="tabs"></div><div class="tools"><label class="search"><span data-icon="search"></span><input type="search" id="q" placeholder="搜索比赛或方向" aria-label="搜索比赛或方向"></label>
+<label class="sort"><span data-icon="sort"></span><select id="order" aria-label="排序"><option value="rank">推荐优先级</option><option value="entry">报名截止</option><option value="end">提交截止</option><option value="size">参赛队伍</option><option value="prize">奖金总额</option></select><span data-icon="down"></span></label></div></section>
+<div id="heading" hidden></div>
+<section class="table" aria-label="比赛列表"><div class="columns head"><span>优先级</span><span>竞赛 / 方向</span><span>公开榜首</span><button id="explain" data-icon="info">银牌线</button><span>参赛队伍</span><span>报名 / 提交截止</span><span></span></div>
+<div id="rows" aria-live="polite"><div class="empty">正在读取赛事…</div></div></section>
+<div class="tips"><span data-icon="info"></span><span>银牌线取自当前公开榜，显示同分也可能排在银牌区外。最终奖牌以 Kaggle 结算为准。点击比赛查看分差与时间表。</span></div>
+<footer><span>银线 · 非官方竞赛工具</span><div><a href="https://www.kaggle.com/competitions" target="_blank" rel="noopener">Kaggle 赛事</a><a href="https://www.kaggle.com/progression/competitions" target="_blank" rel="noopener">奖牌规则</a><a href="https://github.com/otherworldly777/saili/actions/workflows/daily-kaggle.yml" target="_blank" rel="noopener">更新记录</a></div></footer>
+</main>
+<dialog id="panel" aria-labelledby="ptitle"><div class="paneltop"><span id="caption"></span><button id="close" data-icon="close" aria-label="关闭"></button></div><div id="inside"></div></dialog>
+<div id="toast" role="status"></div></body></html>
