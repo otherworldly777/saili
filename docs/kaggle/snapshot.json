@@ -1,0 +1,966 @@
+{
+  "updated": "2026-12-23T13:14:58Z",
+  "items": [
+    {
+      "id": 161954,
+      "slug": "google-verifiable-quantum-circuit-compilation",
+      "title": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
+      "brief": "Reducing the resources required for quantum applications",
+      "medals": true,
+      "segment": 1,
+      "host": "Google Quantum AI",
+      "kind": "file",
+      "start": "2026-10-22T18:00:26.327Z",
+      "entry": "2027-01-13T23:59:00Z",
+      "merge": "2027-01-13T23:59:00Z",
+      "end": "2027-01-20T23:59:00Z",
+      "metric": "Google Quantum AI Metric",
+      "public": 50,
+      "daily": 5,
+      "final": 2,
+      "teams": 5478,
+      "teamSize": 5,
+      "verified": true,
+      "cpu": 540,
+      "gpu": 540,
+      "prize": {
+        "id": "USD",
+        "quantity": 150000,
+        "clarification": "Main leaderboard: $100k; Additional prizes: $50k"
+      },
+      "tags": [
+        "physics",
+        "computer science",
+        "custom metric"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:36Z",
+        "n": 5478,
+        "first": "37.20466",
+        "higher": true,
+        "median": "33.21180",
+        "silver": "33.88501",
+        "rank": 273,
+        "basis": "badge",
+        "tied": 175,
+        "belowTie": true,
+        "edge": 273,
+        "target": "33.89028",
+        "targetRank": 218,
+        "gold": 20,
+        "silverCount": 253
+      },
+      "history": [
+        [
+          "2026-12-23",
+          "37.20466",
+          "33.88501",
+          273,
+          5478
+        ]
+      ]
+    },
+    {
+      "id": 165501,
+      "slug": "generalist-gaming-agent",
+      "title": "Generalist Gaming Agent",
+      "brief": "Build an agent that can play unfamiliar games",
+      "medals": true,
+      "segment": 2,
+      "host": "GARC (Generalist Agent Research Collective)",
+      "kind": "code",
+      "start": "2026-11-23T18:30:56.253Z",
+      "entry": "2027-02-22T23:59:59Z",
+      "merge": "2027-02-22T23:59:00Z",
+      "end": "2027-03-01T23:59:00Z",
+      "metric": "Gaming generalist evaluation",
+      "public": 50,
+      "daily": 1,
+      "final": 2,
+      "teams": 3438,
+      "teamSize": 5,
+      "verified": true,
+      "cpu": 540,
+      "gpu": 540,
+      "prize": {
+        "id": "USD",
+        "quantity": 50000
+      },
+      "tags": [
+        "games",
+        "agentic",
+        "custom metric"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:37Z",
+        "n": 3438,
+        "first": "0.588",
+        "higher": true,
+        "median": "0.330",
+        "silver": "0.412",
+        "rank": 171,
+        "basis": "badge",
+        "tied": 13,
+        "belowTie": true,
+        "edge": 171,
+        "target": "0.416",
+        "targetRank": 136,
+        "gold": 16,
+        "silverCount": 155
+      },
+      "history": [
+        [
+          "2026-12-23",
+          "0.588",
+          "0.412",
+          171,
+          3438
+        ]
+      ]
+    },
+    {
+      "id": 170484,
+      "slug": "name-that-llm",
+      "title": "Name That LLM",
+      "brief": "Identify the model behind the text",
+      "medals": true,
+      "segment": 1,
+      "host": "Kaggle",
+      "kind": "code",
+      "start": "2026-10-14T13:15:00Z",
+      "entry": "2027-01-06T23:59:00Z",
+      "merge": "2027-01-06T23:59:00Z",
+      "end": "2027-01-14T23:59:00.817Z",
+      "metric": "Balanced Accuracy Score",
+      "public": 40,
+      "daily": 5,
+      "final": 2,
+      "teams": 11160,
+      "teamSize": 5,
+      "verified": true,
+      "cpu": 540,
+      "gpu": 540,
+      "prize": {
+        "id": "USD",
+        "quantity": 50000
+      },
+      "tags": [
+        "classification",
+        "balanced accuracy score"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:39Z",
+        "n": 11160,
+        "first": "0.844",
+        "higher": true,
+        "median": "0.670",
+        "silver": "0.765",
+        "rank": 558,
+        "basis": "badge",
+        "tied": 138,
+        "belowTie": true,
+        "edge": 558,
+        "target": "0.765",
+        "targetRank": 446,
+        "gold": 32,
+        "silverCount": 526
+      },
+      "history": [
+        [
+          "2026-12-23",
+          "0.844",
+          "0.765",
+          558,
+          11160
+        ]
+      ]
+    },
+    {
+      "id": 176269,
+      "slug": "novartis-breastcancer",
+      "title": "Novartis - Breast Cancer Progression Prediction",
+      "brief": "Rank relative risk of earlier disease worsening from early clinical records",
+      "medals": true,
+      "segment": 1,
+      "host": "Novartis ",
+      "kind": "code",
+      "start": "2026-12-17T18:29:21.730Z",
+      "entry": "2027-03-11T23:59:00Z",
+      "merge": "2027-03-11T23:59:00Z",
+      "end": "2027-03-18T23:59:00Z",
+      "metric": "Novartis Metric (176269)",
+      "public": 35,
+      "daily": 3,
+      "final": 2,
+      "teams": 3285,
+      "teamSize": 5,
+      "verified": true,
+      "cpu": 540,
+      "gpu": 540,
+      "prize": {
+        "id": "USD",
+        "quantity": 50000
+      },
+      "tags": [
+        "medicine",
+        "healthcare",
+        "tabular",
+        "cancer",
+        "custom metric"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:40Z",
+        "n": 3285,
+        "first": "0.77",
+        "higher": true,
+        "median": "0.70",
+        "silver": "0.72",
+        "rank": 164,
+        "basis": "badge",
+        "tied": 391,
+        "belowTie": true,
+        "edge": 164,
+        "target": "0.72",
+        "targetRank": 131,
+        "gold": 16,
+        "silverCount": 148
+      },
+      "history": [
+        [
+          "2026-12-23",
+          "0.77",
+          "0.72",
+          164,
+          3285
+        ]
+      ]
+    },
+    {
+      "id": 177055,
+      "slug": "santa-2026",
+      "title": "Santa 2026 - The Elf Calculator",
+      "brief": "Write arithmetic programs to build large target numbers from small starting values in the fewest steps",
+      "medals": true,
+      "segment": 1,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2026-11-18T00:56:01.297Z",
+      "entry": "2027-01-21T23:59:00Z",
+      "merge": "2027-01-21T23:59:00Z",
+      "end": "2027-01-28T23:59:00Z",
+      "metric": "Santa 2026 Metric",
+      "public": 100,
+      "daily": 100,
+      "final": 2,
+      "teams": 7205,
+      "teamSize": 5,
+      "verified": true,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "USD",
+        "quantity": 50000,
+        "clarification": "Includes Rudolph Prize ($10,000). See \"Overview\" for details. "
+      },
+      "tags": [
+        "holidays and cultural events",
+        "competition metric",
+        "optimization",
+        "custom metric"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:41Z",
+        "n": 7206,
+        "first": "118811",
+        "higher": false,
+        "median": "125213",
+        "silver": "123844",
+        "rank": 360,
+        "basis": "badge",
+        "tied": 4,
+        "belowTie": true,
+        "edge": 360,
+        "target": "123810",
+        "targetRank": 288,
+        "gold": 24,
+        "silverCount": 336
+      },
+      "history": [
+        [
+          "2026-12-23",
+          "118811",
+          "123844",
+          360,
+          7206
+        ]
+      ]
+    },
+    {
+      "id": 3004,
+      "slug": "digit-recognizer",
+      "title": "Digit Recognizer",
+      "brief": "Learn computer vision fundamentals with the famous MNIST data",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2012-07-25T20:43:30.087Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-01-01T00:00:00Z",
+      "metric": "Categorization Accuracy",
+      "public": 100,
+      "daily": 5,
+      "final": 6,
+      "teams": 1537,
+      "teamSize": 1,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "tabular",
+        "image",
+        "multiclass classification",
+        "categorizationaccuracy"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:42Z",
+        "n": 1537,
+        "first": "1.00000",
+        "higher": true,
+        "median": "0.98850"
+      }
+    },
+    {
+      "id": 3136,
+      "slug": "titanic",
+      "title": "Titanic - Machine Learning from Disaster",
+      "brief": "Start here! Predict survival on the Titanic and get familiar with ML basics",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2012-09-28T21:13:33.550Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-01-01T00:00:00Z",
+      "metric": "Categorization Accuracy",
+      "public": 100,
+      "daily": 10,
+      "final": 5,
+      "teams": 10408,
+      "teamSize": 10,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "beginner",
+        "tabular",
+        "binary classification",
+        "categorizationaccuracy"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:44Z",
+        "n": 10410,
+        "first": "1.00000",
+        "higher": true,
+        "median": "0.77511"
+      }
+    },
+    {
+      "id": 5407,
+      "slug": "house-prices-advanced-regression-techniques",
+      "title": "House Prices - Advanced Regression Techniques",
+      "brief": "Predict sales prices and practice feature engineering, RFs, and gradient boosting",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2016-08-30T01:08:56.763Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-01-01T00:00:00Z",
+      "metric": "Root Mean Squared Logarithmic Error",
+      "public": 100,
+      "daily": 10,
+      "final": 5,
+      "teams": 4346,
+      "teamSize": 10,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "tabular",
+        "regression",
+        "rmsle"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:45Z",
+        "n": 4347,
+        "first": "0.00000",
+        "higher": false,
+        "median": "0.12921"
+      }
+    },
+    {
+      "id": 10211,
+      "slug": "home-data-for-ml-course",
+      "title": "Housing Prices Competition for Kaggle Learn Users",
+      "brief": "Apply what you learned in the Machine Learning course on Kaggle Learn alongside others in the course.",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2018-07-18T19:25:27.107Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-01-01T23:59:00Z",
+      "metric": "Mean Absolute Error",
+      "public": 50,
+      "daily": 40,
+      "final": 2,
+      "teams": 3445,
+      "teamSize": 20,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "mae"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:47Z",
+        "n": 3445,
+        "first": "0.00000",
+        "higher": false,
+        "median": "20928.54621"
+      }
+    },
+    {
+      "id": 17592,
+      "slug": "connectx",
+      "title": "Connect X",
+      "brief": "Connect your checkers in a row before your opponent!",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "simulation",
+      "start": "2020-01-03T21:25:59Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-01-01T00:00:00Z",
+      "metric": "Connect X",
+      "public": null,
+      "daily": 2,
+      "final": 9,
+      "teams": 363,
+      "teamSize": 5,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "simulations",
+        "custom metric"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:48Z",
+        "n": 363,
+        "first": "1201.4",
+        "higher": true,
+        "median": "652.7"
+      }
+    },
+    {
+      "id": 17777,
+      "slug": "nlp-getting-started",
+      "title": "Natural Language Processing with Disaster Tweets",
+      "brief": "Predict which Tweets are about real disasters and which ones are not",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2019-12-23T22:02:26.193Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-01-01T00:00:00Z",
+      "metric": "F-Score (Micro)",
+      "public": 100,
+      "daily": 5,
+      "final": 2,
+      "teams": 819,
+      "teamSize": 5,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "nlp",
+        "text",
+        "binary classification",
+        "custom metric"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:49Z",
+        "n": 819,
+        "first": "1.00000",
+        "higher": true,
+        "median": "0.81182"
+      }
+    },
+    {
+      "id": 21154,
+      "slug": "tpu-getting-started",
+      "title": "Petals to the Metal - Flower Classification on TPU",
+      "brief": "Getting Started with TPUs on Kaggle!",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "code",
+      "start": "2020-06-18T23:27:53.083Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-06-03T23:59:00Z",
+      "metric": "F-Score (Macro)",
+      "public": 100,
+      "daily": 5,
+      "final": 2,
+      "teams": 120,
+      "teamSize": 5,
+      "verified": false,
+      "cpu": 180,
+      "gpu": 180,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "image",
+        "multiclass classification",
+        "fscoremacro"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:50Z",
+        "n": 120,
+        "first": "0.99072",
+        "higher": true,
+        "median": "0.90758"
+      }
+    },
+    {
+      "id": 21733,
+      "slug": "contradictory-my-dear-watson",
+      "title": "Contradictory, My Dear Watson",
+      "brief": "Detecting contradiction and entailment in multilingual text using TPUs",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "code",
+      "start": "2020-07-30T21:03:15.780Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-07-01T23:59:00Z",
+      "metric": "Categorization Accuracy",
+      "public": 100,
+      "daily": 5,
+      "final": 2,
+      "teams": 129,
+      "teamSize": 5,
+      "verified": false,
+      "cpu": 120,
+      "gpu": 120,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "nlp",
+        "text",
+        "multiclass classification",
+        "categorizationaccuracy"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:51Z",
+        "n": 129,
+        "first": "1.00000",
+        "higher": true,
+        "median": "0.69528"
+      }
+    },
+    {
+      "id": 29781,
+      "slug": "store-sales-time-series-forecasting",
+      "title": "Store Sales - Time Series Forecasting",
+      "brief": "Use machine learning to predict grocery sales",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2021-10-06T17:45:52.597Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-06-30T23:59:00Z",
+      "metric": "Root Mean Squared Logarithmic Error",
+      "public": 100,
+      "daily": 5,
+      "final": 2,
+      "teams": 1347,
+      "teamSize": 5,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "beginner",
+        "time series analysis",
+        "tabular",
+        "rmsle"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:52Z",
+        "n": 1347,
+        "first": "0.32229",
+        "higher": false,
+        "median": "0.39014"
+      }
+    },
+    {
+      "id": 34377,
+      "slug": "spaceship-titanic",
+      "title": "Spaceship Titanic",
+      "brief": "Predict which passengers are transported to an alternate dimension",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2022-02-23T19:33:28.377Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-01-01T00:00:00Z",
+      "metric": "Categorization Accuracy",
+      "public": 100,
+      "daily": 10,
+      "final": 5,
+      "teams": 2350,
+      "teamSize": 10,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "beginner",
+        "tabular",
+        "binary classification",
+        "categorizationaccuracy"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:53Z",
+        "n": 2350,
+        "first": "0.96539",
+        "higher": true,
+        "median": "0.80406"
+      }
+    },
+    {
+      "id": 86518,
+      "slug": "llm-classification-finetuning",
+      "title": "LLM Classification Finetuning",
+      "brief": "Finetune LLMs to Predict Human Preference using Chatbot Arena conversations",
+      "medals": false,
+      "segment": 5,
+      "host": "Kaggle",
+      "kind": "code",
+      "start": "2024-10-16T19:00:30.487Z",
+      "entry": null,
+      "merge": null,
+      "end": "2030-07-01T23:59:00Z",
+      "metric": "Log Loss",
+      "public": 55,
+      "daily": 10,
+      "final": 2,
+      "teams": 516,
+      "teamSize": 10,
+      "verified": false,
+      "cpu": 540,
+      "gpu": 540,
+      "prize": {
+        "id": "KNOWLEDGE"
+      },
+      "tags": [
+        "languages",
+        "text conversation",
+        "log loss"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:54Z",
+        "n": 516,
+        "first": "0.79954",
+        "higher": false,
+        "median": "1.00054"
+      }
+    },
+    {
+      "id": 125226,
+      "slug": "playground-series-s6e12",
+      "title": "Predicting Employee Attrition",
+      "brief": "Playground Series - Season 6 Episode 12",
+      "medals": false,
+      "segment": 8,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2026-12-01T00:00:00Z",
+      "entry": null,
+      "merge": null,
+      "end": "2026-12-31T23:59:00Z",
+      "metric": "Roc Auc Score",
+      "public": 20,
+      "daily": 5,
+      "final": 2,
+      "teams": 2638,
+      "teamSize": 3,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "SWAG",
+        "quantity": 3
+      },
+      "tags": [
+        "beginner",
+        "tabular",
+        "roc auc score"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:55Z",
+        "n": 2638,
+        "first": "0.84540",
+        "higher": true,
+        "median": "0.83772"
+      }
+    },
+    {
+      "id": 162982,
+      "slug": "nfl-big-data-bowl-2027",
+      "title": "NFL Big Data Bowl 2027",
+      "brief": "Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance",
+      "medals": false,
+      "segment": 1,
+      "host": "The National Football League",
+      "kind": "judged",
+      "start": "2026-10-06T19:43:47.377Z",
+      "entry": "2027-01-06T23:59:59Z",
+      "merge": "2027-01-06T23:59:59Z",
+      "end": "2027-01-06T23:59:00Z",
+      "metric": "",
+      "public": null,
+      "daily": 5,
+      "final": null,
+      "teams": 1392,
+      "teamSize": 5,
+      "verified": true,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "USD",
+        "quantity": 100000
+      },
+      "tags": [
+        "football",
+        "sports",
+        "data analytics"
+      ]
+    },
+    {
+      "id": 166661,
+      "slug": "squares-in-squares",
+      "title": "Squares in Squares",
+      "brief": "Find the smallest enclosing square for N unit squares",
+      "medals": false,
+      "segment": 8,
+      "host": "Kaggle",
+      "kind": "file",
+      "start": "2026-10-21T21:00:04.467Z",
+      "entry": "2027-07-11T23:59:00Z",
+      "merge": "2027-07-11T23:59:00Z",
+      "end": "2027-07-18T23:59:00Z",
+      "metric": "Squares in Squares",
+      "public": 100,
+      "daily": 10,
+      "final": 1,
+      "teams": 3489,
+      "teamSize": 5,
+      "verified": true,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "USD",
+        "quantity": 50000,
+        "clarification": "Prizes will be awarded at the 3-month, 6-month, and 9-month marks"
+      },
+      "tags": [
+        "optimization",
+        "mathematics",
+        "math",
+        "custom metric"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:56Z",
+        "n": 3489,
+        "first": "22.0214235322",
+        "higher": false,
+        "median": "22.2042464034"
+      }
+    },
+    {
+      "id": 168019,
+      "slug": "the-pokemon-company-ptcg-ai-battle-challenge-playground",
+      "title": "The Pokémon Company - PTCG AI Battle Challenge Playground",
+      "brief": "Build an AI Training Agent to play the Pokémon Trading Card Game",
+      "medals": false,
+      "segment": 8,
+      "host": "The Pokémon Company - PTCGABC Team",
+      "kind": "simulation",
+      "start": "2026-09-29T00:31:00.783Z",
+      "entry": "2027-01-01T23:59:59Z",
+      "merge": "2027-01-01T23:59:59Z",
+      "end": "2027-01-08T23:59:59Z",
+      "metric": "cabt_bo3",
+      "public": null,
+      "daily": 5,
+      "final": 2,
+      "teams": 1164,
+      "teamSize": 5,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "SWAG"
+      },
+      "tags": [
+        "games",
+        "artificial intelligence",
+        "reinforcement learning",
+        "custom metric"
+      ],
+      "board": {
+        "at": "2026-12-23T13:14:57Z",
+        "n": 1164,
+        "first": "1422.5",
+        "higher": true,
+        "median": "695.9"
+      }
+    },
+    {
+      "id": 178013,
+      "slug": "physical-engineerings-last-exam",
+      "title": "Google - Agent Harness on Physical-Engineering's Last Exam",
+      "brief": "Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks",
+      "medals": false,
+      "segment": 1,
+      "host": "Google",
+      "kind": "judged",
+      "start": "2026-11-09T19:19:06.950Z",
+      "entry": null,
+      "merge": null,
+      "end": "2027-01-05T23:59:59Z",
+      "metric": "",
+      "public": null,
+      "daily": 1,
+      "final": null,
+      "teams": 414,
+      "teamSize": 5,
+      "verified": true,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "USD",
+        "quantity": 400000
+      },
+      "tags": [
+        "engineering",
+        "nlp",
+        "model comparison",
+        "agentic"
+      ]
+    },
+    {
+      "id": 179593,
+      "slug": "petfinder-ai-fur-good",
+      "title": "PetFinder.my - AI Fur Good",
+      "brief": "Use AI to help PetFinder.my, shelters, and rescuers fundraise online",
+      "medals": false,
+      "segment": 2,
+      "host": "PetFinder.my",
+      "kind": "judged",
+      "start": "2026-12-15T14:21:01.190Z",
+      "entry": null,
+      "merge": null,
+      "end": "2027-02-28T23:59:59Z",
+      "metric": "",
+      "public": null,
+      "daily": 5,
+      "final": null,
+      "teams": 201,
+      "teamSize": 5,
+      "verified": true,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "USD",
+        "quantity": 50000
+      },
+      "tags": [
+        "animals",
+        "crowdfunding"
+      ]
+    },
+    {
+      "id": 185236,
+      "slug": "5-day-ai-evaluation-intensive-course-with-google",
+      "title": "5-Day AI Evaluation Intensive Course with Google",
+      "brief": "January 25 – 29, 2027",
+      "medals": false,
+      "segment": 1,
+      "host": "Google",
+      "kind": "judged",
+      "start": "2026-12-07T16:15:28.253Z",
+      "entry": null,
+      "merge": null,
+      "end": "2027-01-29T12:59:59Z",
+      "metric": "",
+      "public": null,
+      "daily": 5,
+      "final": null,
+      "teams": 0,
+      "teamSize": 1,
+      "verified": false,
+      "cpu": null,
+      "gpu": null,
+      "prize": {
+        "id": "KUDOS"
+      },
+      "tags": [
+        "learn",
+        "evaluation"
+      ]
+    }
+  ],
+  "failed": []
+}
