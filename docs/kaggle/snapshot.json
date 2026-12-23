@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:14:58Z",
+  "updated": "2026-12-23T13:16:39Z",
   "items": [
     {
       "id": 161954,
@@ -34,7 +34,7 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-23T13:14:36Z",
+        "at": "2026-12-23T13:16:24Z",
         "n": 5478,
         "first": "37.20466",
         "higher": true,
@@ -42,7 +42,7 @@
         "silver": "33.88501",
         "rank": 273,
         "basis": "badge",
-        "tied": 175,
+        "tied": 176,
         "belowTie": true,
         "edge": 273,
         "target": "33.89028",
@@ -92,7 +92,7 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-23T13:14:37Z",
+        "at": "2026-12-23T13:16:25Z",
         "n": 3438,
         "first": "0.588",
         "higher": true,
@@ -149,7 +149,7 @@
         "balanced accuracy score"
       ],
       "board": {
-        "at": "2026-12-23T13:14:39Z",
+        "at": "2026-12-23T13:16:26Z",
         "n": 11160,
         "first": "0.844",
         "higher": true,
@@ -209,7 +209,7 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-23T13:14:40Z",
+        "at": "2026-12-23T13:16:27Z",
         "n": 3285,
         "first": "0.77",
         "higher": true,
@@ -269,16 +269,16 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-23T13:14:41Z",
-        "n": 7206,
+        "at": "2026-12-23T13:16:28Z",
+        "n": 7209,
         "first": "118811",
         "higher": false,
         "median": "125213",
-        "silver": "123844",
+        "silver": "123843",
         "rank": 360,
         "basis": "badge",
-        "tied": 4,
-        "belowTie": true,
+        "tied": 3,
+        "belowTie": false,
         "edge": 360,
         "target": "123810",
         "targetRank": 288,
@@ -289,9 +289,9 @@
         [
           "2026-12-23",
           "118811",
-          "123844",
+          "123843",
           360,
-          7206
+          7209
         ]
       ]
     },
@@ -327,7 +327,7 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-23T13:14:42Z",
+        "at": "2026-12-23T13:16:28Z",
         "n": 1537,
         "first": "1.00000",
         "higher": true,
@@ -366,7 +366,7 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-23T13:14:44Z",
+        "at": "2026-12-23T13:16:30Z",
         "n": 10410,
         "first": "1.00000",
         "higher": true,
@@ -404,7 +404,7 @@
         "rmsle"
       ],
       "board": {
-        "at": "2026-12-23T13:14:45Z",
+        "at": "2026-12-23T13:16:30Z",
         "n": 4347,
         "first": "0.00000",
         "higher": false,
@@ -440,7 +440,7 @@
         "mae"
       ],
       "board": {
-        "at": "2026-12-23T13:14:47Z",
+        "at": "2026-12-23T13:16:31Z",
         "n": 3445,
         "first": "0.00000",
         "higher": false,
@@ -477,7 +477,7 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-23T13:14:48Z",
+        "at": "2026-12-23T13:16:32Z",
         "n": 363,
         "first": "1201.4",
         "higher": true,
@@ -516,7 +516,7 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-23T13:14:49Z",
+        "at": "2026-12-23T13:16:33Z",
         "n": 819,
         "first": "1.00000",
         "higher": true,
@@ -554,7 +554,7 @@
         "fscoremacro"
       ],
       "board": {
-        "at": "2026-12-23T13:14:50Z",
+        "at": "2026-12-23T13:16:33Z",
         "n": 120,
         "first": "0.99072",
         "higher": true,
@@ -593,7 +593,7 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-23T13:14:51Z",
+        "at": "2026-12-23T13:16:34Z",
         "n": 129,
         "first": "1.00000",
         "higher": true,
@@ -632,7 +632,7 @@
         "rmsle"
       ],
       "board": {
-        "at": "2026-12-23T13:14:52Z",
+        "at": "2026-12-23T13:16:35Z",
         "n": 1347,
         "first": "0.32229",
         "higher": false,
@@ -671,7 +671,7 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-23T13:14:53Z",
+        "at": "2026-12-23T13:16:36Z",
         "n": 2350,
         "first": "0.96539",
         "higher": true,
@@ -709,7 +709,7 @@
         "log loss"
       ],
       "board": {
-        "at": "2026-12-23T13:14:54Z",
+        "at": "2026-12-23T13:16:36Z",
         "n": 516,
         "first": "0.79954",
         "higher": false,
@@ -748,7 +748,7 @@
         "roc auc score"
       ],
       "board": {
-        "at": "2026-12-23T13:14:55Z",
+        "at": "2026-12-23T13:16:37Z",
         "n": 2638,
         "first": "0.84540",
         "higher": true,
@@ -821,7 +821,7 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-23T13:14:56Z",
+        "at": "2026-12-23T13:16:38Z",
         "n": 3489,
         "first": "22.0214235322",
         "higher": false,
@@ -860,7 +860,7 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-23T13:14:57Z",
+        "at": "2026-12-23T13:16:39Z",
         "n": 1164,
         "first": "1422.5",
         "higher": true,
