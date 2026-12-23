@@ -1,0 +1,55 @@
+name: Kaggle silver tracker
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-kaggle.yml'
+      - 'kaggle/refresh.py'
+
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: daily-kaggle
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Read Kaggle public standings
+        run: |
+          python3 -c 'import requests' || python3 -m pip install requests
+          python3 kaggle/refresh.py
+      - name: Publish only the aggregated snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          file=docs/kaggle/snapshot.json
+          git add -- "$file"
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m '更新 Kaggle 公开榜、银牌线和赛程' -- "$file"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Check the public copy
+        run: |
+          for attempt in {1..16}; do
+            sleep 15
+            if curl --fail --max-time 20 -sS "https://otherworldly777.github.io/saili/kaggle/snapshot.json?v=$GITHUB_RUN_ID-$attempt" -o /tmp/silver-public.json && cmp -s /tmp/silver-public.json docs/kaggle/snapshot.json; then
+              echo 'Public snapshot verified'
+              exit 0
+            fi
+          done
+          echo '::error::Public data has not caught up'
+          exit 1
