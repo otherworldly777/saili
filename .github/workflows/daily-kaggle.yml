@@ -3,7 +3,6 @@ on:
   schedule:
     # Backup for the cloud timer at :17. Run only if this slot is still missing.
     - cron: '32 */2 * * *'
-    - cron: '48 7 24 12 *'
   workflow_dispatch:
   push:
     branches: [main]
