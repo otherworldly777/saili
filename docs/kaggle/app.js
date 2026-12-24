@@ -100,7 +100,8 @@ function draw(){
  const list={medal,other,all:active,stars:items.filter(fav)}
  $('#summary').innerHTML='<strong>'+medal.length+'</strong> 场奖牌赛 <em>·</em> '+active.length+' 项进行中 <em>·</em> 按冲银难度与备赛时间排序'
  $('#stamp').textContent='更新于 '+cn(snap.updated)
- const due=Math.floor((Date.now()-42*60000)/7200000)*7200000+17*60000
+ // Accept early starts from :07 and flag missing data 25 minutes after :17.
+ const due=Math.floor((Date.now()-42*60000)/7200000)*7200000+7*60000
  const stale=Date.parse(snap.updated)<due
  $('#fresh').classList.toggle('late',stale||!!snap.failed?.length)
  $('#message').textContent=(stale?'本轮更新延迟，当前显示上次数据。 ':'')+(snap.failed?.length?snap.failed.length+' 项榜单暂未更新，已标注。':'')

@@ -33,8 +33,8 @@ jobs:
           from datetime import datetime, timezone
           from pathlib import Path
           now = datetime.now(timezone.utc)
-          # UTC and Beijing have the same parity of hours. Windows start at even hours + 17 min.
-          start = (int(now.timestamp()) - 17*60) // 7200 * 7200 + 17*60
+          # Count signals up to ten minutes early towards the intended :17 run.
+          start = (int(now.timestamp()) - 7*60) // 7200 * 7200 + 7*60
           snapshot = Path('docs/kaggle/snapshot.json')
           last = json.loads(snapshot.read_text(encoding='utf-8'))['updated']
           updated = datetime.fromisoformat(last.replace('Z', '+00:00'))
