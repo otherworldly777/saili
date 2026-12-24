@@ -1,12 +1,14 @@
 name: Kaggle silver tracker
 on:
   schedule:
-    - cron: '17 */2 * * *'
+    # Backup for the cloud timer at :17. Run only if this slot is still missing.
+    - cron: '32 */2 * * *'
+    - cron: '48 7 24 12 *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/daily-kaggle.yml'
+      - 'kaggle/tick.json'
       - 'kaggle/refresh.py'
 
 permissions:
@@ -23,11 +25,32 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: main
+      - name: Check the current two-hour window
+        id: window
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          now = datetime.now(timezone.utc)
+          # UTC and Beijing have the same parity of hours. Windows start at even hours + 17 min.
+          start = (int(now.timestamp()) - 17*60) // 7200 * 7200 + 17*60
+          snapshot = Path('docs/kaggle/snapshot.json')
+          last = json.loads(snapshot.read_text(encoding='utf-8'))['updated']
+          updated = datetime.fromisoformat(last.replace('Z', '+00:00'))
+          event = os.environ['GITHUB_EVENT_NAME']
+          due = event == 'workflow_dispatch' or updated.timestamp() < start
+          print(f'{event}: slot={datetime.fromtimestamp(start, timezone.utc)}, snapshot={last}, due={due}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              print(f'refresh={str(due).lower()}', file=out)
+          PY
       - name: Read Kaggle public standings
+        if: steps.window.outputs.refresh == 'true'
         run: |
           python3 -c 'import requests' || python3 -m pip install requests
           python3 kaggle/refresh.py
       - name: Publish only the aggregated snapshot
+        if: steps.window.outputs.refresh == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -41,7 +64,18 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          if ! gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; then
+            sleep 20
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          fi
+      - name: Retry publication if the snapshot already exists
+        if: steps.window.outputs.refresh != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! curl -fsS --retry 2 --max-time 20 "https://otherworldly777.github.io/saili/kaggle/snapshot.json?v=$GITHUB_RUN_ID" -o /tmp/silver-check.json || ! cmp -s /tmp/silver-check.json docs/kaggle/snapshot.json; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          fi
       - name: Check the public copy
         run: |
           for attempt in {1..16}; do
