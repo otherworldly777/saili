@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:29:57Z",
+  "updated": "2026-12-24T01:32:31Z",
   "items": [
     {
       "id": 161954,
@@ -29,12 +29,12 @@
         "clarification": "Main leaderboard: $100k; Additional prizes: $50k"
       },
       "tags": [
-        "physics",
         "computer science",
+        "physics",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-24T01:29:16Z",
+        "at": "2026-12-24T01:32:01Z",
         "n": 5509,
         "first": "37.85711",
         "higher": true,
@@ -42,7 +42,7 @@
         "silver": "33.94354",
         "rank": 275,
         "basis": "badge",
-        "tied": 163,
+        "tied": 164,
         "belowTie": true,
         "edge": 275,
         "target": "33.94354",
@@ -51,7 +51,7 @@
         "silverCount": 254
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:17Z",
+        "at": "2026-12-24T01:32:02Z",
         "top": [
           {
             "score": "33.94354",
@@ -114,12 +114,12 @@
         "quantity": 50000
       },
       "tags": [
-        "agentic",
         "games",
+        "agentic",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-24T01:29:18Z",
+        "at": "2026-12-24T01:32:02Z",
         "n": 3497,
         "first": "0.588",
         "higher": true,
@@ -136,7 +136,7 @@
         "silverCount": 158
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:19Z",
+        "at": "2026-12-24T01:32:03Z",
         "top": [
           {
             "score": "0.429",
@@ -203,7 +203,7 @@
         "balanced accuracy score"
       ],
       "board": {
-        "at": "2026-12-24T01:29:21Z",
+        "at": "2026-12-24T01:32:04Z",
         "n": 11256,
         "first": "0.844",
         "higher": true,
@@ -220,7 +220,7 @@
         "silverCount": 530
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:22Z",
+        "at": "2026-12-24T01:32:05Z",
         "top": [
           {
             "score": "0.769",
@@ -285,12 +285,12 @@
       "tags": [
         "healthcare",
         "medicine",
-        "cancer",
         "tabular",
+        "cancer",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-24T01:29:23Z",
+        "at": "2026-12-24T01:32:06Z",
         "n": 3408,
         "first": "0.79",
         "higher": true,
@@ -307,7 +307,7 @@
         "silverCount": 154
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:24Z",
+        "at": "2026-12-24T01:32:07Z",
         "top": [
           {
             "score": "0.72",
@@ -371,17 +371,17 @@
         "clarification": "Includes Rudolph Prize ($10,000). See \"Overview\" for details. "
       },
       "tags": [
-        "competition metric",
         "optimization",
         "holidays and cultural events",
+        "competition metric",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-24T01:29:25Z",
-        "n": 7283,
+        "at": "2026-12-24T01:32:08Z",
+        "n": 7284,
         "first": "118811",
         "higher": false,
-        "median": "125194",
+        "median": "125191",
         "silver": "123802",
         "rank": 364,
         "basis": "badge",
@@ -394,7 +394,7 @@
         "silverCount": 340
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:27Z",
+        "at": "2026-12-24T01:32:09Z",
         "top": [
           {
             "score": "123835",
@@ -426,7 +426,7 @@
           "118811",
           "123802",
           364,
-          7283
+          7284
         ]
       ]
     },
@@ -462,14 +462,14 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-24T01:29:28Z",
+        "at": "2026-12-24T01:32:09Z",
         "n": 1531,
         "first": "1.00000",
         "higher": true,
         "median": "0.98846"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:29Z",
+        "at": "2026-12-24T01:32:10Z",
         "top": [
           {
             "score": "1.00000",
@@ -521,14 +521,14 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-24T01:29:30Z",
+        "at": "2026-12-24T01:32:11Z",
         "n": 10327,
         "first": "1.00000",
         "higher": true,
         "median": "0.77511"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:31Z",
+        "at": "2026-12-24T01:32:12Z",
         "top": [
           {
             "score": "1.00000",
@@ -579,14 +579,14 @@
         "rmsle"
       ],
       "board": {
-        "at": "2026-12-24T01:29:32Z",
+        "at": "2026-12-24T01:32:13Z",
         "n": 4320,
         "first": "0.00000",
         "higher": false,
         "median": "0.12923"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:33Z",
+        "at": "2026-12-24T01:32:14Z",
         "top": [
           {
             "score": "0.00000",
@@ -635,14 +635,14 @@
         "mae"
       ],
       "board": {
-        "at": "2026-12-24T01:29:35Z",
+        "at": "2026-12-24T01:32:15Z",
         "n": 3437,
         "first": "0.00000",
         "higher": false,
         "median": "20928.54621"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:36Z",
+        "at": "2026-12-24T01:32:16Z",
         "top": [
           {
             "score": "0.00000",
@@ -692,14 +692,14 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-24T01:29:37Z",
+        "at": "2026-12-24T01:32:16Z",
         "n": 364,
-        "first": "1201.5",
+        "first": "1196.0",
         "higher": true,
         "median": "649.7"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:38Z",
+        "at": "2026-12-24T01:32:17Z",
         "top": [
           {
             "score": "1166.8",
@@ -751,14 +751,14 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-24T01:29:39Z",
+        "at": "2026-12-24T01:32:18Z",
         "n": 820,
         "first": "1.00000",
         "higher": true,
         "median": "0.81213"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:40Z",
+        "at": "2026-12-24T01:32:19Z",
         "top": [
           {
             "score": "1.00000",
@@ -809,14 +809,14 @@
         "fscoremacro"
       ],
       "board": {
-        "at": "2026-12-24T01:29:41Z",
+        "at": "2026-12-24T01:32:19Z",
         "n": 120,
         "first": "0.99072",
         "higher": true,
         "median": "0.90916"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:42Z",
+        "at": "2026-12-24T01:32:20Z",
         "top": [
           {
             "score": "0.98534",
@@ -868,14 +868,14 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-24T01:29:43Z",
+        "at": "2026-12-24T01:32:21Z",
         "n": 128,
         "first": "1.00000",
         "higher": true,
         "median": "0.69894"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:44Z",
+        "at": "2026-12-24T01:32:21Z",
         "top": [
           {
             "score": "1.00000",
@@ -927,14 +927,14 @@
         "rmsle"
       ],
       "board": {
-        "at": "2026-12-24T01:29:45Z",
+        "at": "2026-12-24T01:32:22Z",
         "n": 1347,
         "first": "0.32229",
         "higher": false,
         "median": "0.38980"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:46Z",
+        "at": "2026-12-24T01:32:23Z",
         "top": [
           {
             "score": "0.36973",
@@ -986,14 +986,14 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-24T01:29:47Z",
+        "at": "2026-12-24T01:32:24Z",
         "n": 2347,
         "first": "0.96539",
         "higher": true,
         "median": "0.80406"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:48Z",
+        "at": "2026-12-24T01:32:24Z",
         "top": [
           {
             "score": "0.82698",
@@ -1044,14 +1044,14 @@
         "log loss"
       ],
       "board": {
-        "at": "2026-12-24T01:29:49Z",
+        "at": "2026-12-24T01:32:25Z",
         "n": 511,
         "first": "0.79954",
         "higher": false,
         "median": "0.99966"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:50Z",
+        "at": "2026-12-24T01:32:26Z",
         "top": [
           {
             "score": "0.81918",
@@ -1103,14 +1103,14 @@
         "roc auc score"
       ],
       "board": {
-        "at": "2026-12-24T01:29:51Z",
+        "at": "2026-12-24T01:32:27Z",
         "n": 2688,
         "first": "0.84548",
         "higher": true,
         "median": "0.83773"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:52Z",
+        "at": "2026-12-24T01:32:27Z",
         "top": [
           {
             "score": "0.84496",
@@ -1157,9 +1157,9 @@
         "quantity": 100000
       },
       "tags": [
+        "data analytics",
         "football",
-        "sports",
-        "data analytics"
+        "sports"
       ]
     },
     {
@@ -1196,14 +1196,14 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-24T01:29:53Z",
+        "at": "2026-12-24T01:32:28Z",
         "n": 3512,
         "first": "22.0208998019",
         "higher": false,
         "median": "22.2007505188"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:55Z",
+        "at": "2026-12-24T01:32:29Z",
         "top": [
           {
             "score": "22.0544653717",
@@ -1249,20 +1249,20 @@
         "id": "SWAG"
       },
       "tags": [
-        "games",
-        "artificial intelligence",
         "reinforcement learning",
+        "artificial intelligence",
+        "games",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-24T01:29:56Z",
+        "at": "2026-12-24T01:32:30Z",
         "n": 1165,
-        "first": "1407.0",
+        "first": "1410.7",
         "higher": true,
         "median": "694.3"
       },
       "notebooks": {
-        "at": "2026-12-24T01:29:57Z",
+        "at": "2026-12-24T01:32:31Z",
         "top": [
           {
             "score": "1000.2",
@@ -1309,10 +1309,10 @@
         "quantity": 400000
       },
       "tags": [
+        "agentic",
         "engineering",
-        "nlp",
         "model comparison",
-        "agentic"
+        "nlp"
       ]
     },
     {
