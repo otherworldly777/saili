@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "items": [
     {
       "id": "c1",
@@ -1734,6 +1734,28 @@
         ]
       ],
       "verified": "2026-12-21"
+    },
+    {
+      "id": "c84",
+      "code": "B-17",
+      "title": "睿抗机器人开发者大赛（RAICOM）",
+      "track": "2027 · CAIM 工创、CAIA 设计、CAIP 强脑、CAIR 强体",
+      "state": "待核实",
+      "from": "待核实",
+      "to": "待核实",
+      "time": null,
+      "note": "北京理工大学已于 2026 年 12 月 17 日启动校内选拔，其 2027 年 1 月 15 日截止仅适用于该校。重庆赛区及重邮校选、官网正式报名日期待核实。",
+      "links": [
+        [
+          "北京理工大学教务部 · 2027 校选",
+          "https://jwb.bit.edu.cn/xs/pyfa_2/tzgg__26/c39fe8f158d54920babd99e1c30d8b4b.htm"
+        ],
+        [
+          "睿抗官网",
+          "https://www.raicom.com.cn/"
+        ]
+      ],
+      "verified": "2026-12-24"
     }
   ]
 }
