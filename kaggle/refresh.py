@@ -1,4 +1,4 @@
-"""Daily Kaggle public standings snapshot. Publishes aggregates only."""
+"""Kaggle standings and links to scored public notebooks. No account required."""
 import json, os, sys, time, math, re, datetime as dt
 from pathlib import Path
 import requests
@@ -6,7 +6,7 @@ from decimal import Decimal, InvalidOperation
 
 ROOT = Path(__file__).resolve().parent
 DEST = ROOT.parent / "docs" / "kaggle" / "snapshot.json"
-BASE = "https://www.kaggle.com/api/i/competitions."
+BASE = "https://www.kaggle.com/api/i/"
 session = requests.Session()
 def now():
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z')
@@ -15,7 +15,8 @@ def parse(s):
 def fetch(service,params):
     for i in range(3):
         try:
-            r=session.post(BASE+service,json=params,timeout=(15,45))
+            namespace='' if service.startswith('kernels.') else 'competitions.'
+            r=session.post(BASE+namespace+service,json=params,timeout=(15,45))
             r.raise_for_status()
             return r.json()
         except (ValueError, requests.RequestException) as exc:
@@ -70,6 +71,36 @@ def standings(c,data):
             b['silverCount']=len(silver)
     return b
 
+def ranked_notebooks(a, data):
+    board=a['board']
+    places=max(0,-number(board.get('silver',board['first'])).as_tuple().exponent)
+    rows=[]
+    seen=set()
+    for k in data['kernels']:
+        value=number(k.get('bestPublicScore'))
+        path=k.get('scriptUrl','')
+        if value is None or not k.get('hasLinkedSubmission') or not re.fullmatch(r'/code/[\w-]+/[\w.-]+',path):
+            continue
+        if path in seen or path.split('/')[-1] in ('.','..'):
+            continue
+        refs=[s.get('reference',{}).get('sourceId') for s in k.get('dataSources',[])
+              if s.get('dataSourceUrl','').startswith('/competitions/')]
+        if refs and (len(set(refs))!=1 or a['id'] not in refs):
+            continue
+        seen.add(path)
+        rows.append({'score':format(value,'.%df'%places),'path':path,'title':k.get('title','')[:160] or path.split('/')[-1]})
+    rows.sort(key=lambda x:number(x['score']),reverse=board['higher'])
+    if not rows and data.get('kernels') and any(k.get('bestPublicScore') is not None for k in data['kernels']):
+        raise ValueError('no verifiable linked code')
+    return {'at':now(),'top':rows[:3]}
+
+def notebooks(a):
+    order='SCORE_DESCENDING' if a['board']['higher'] else 'SCORE_ASCENDING'
+    body={'kernelFilterCriteria':{'listRequest':{'competitionId':a['id'],'sortBy':order,'pageSize':20,
+           'group':'EVERYONE','page':1}},'detailFilterCriteria':{'deletedAccessBehavior':'RETURN_NOTHING',
+           'unauthorizedAccessBehavior':'RETURN_NOTHING'}}
+    return ranked_notebooks(a,fetch('kernels.KernelsService/ListKernels',body))
+
 def meta(c):
     alg=c.get('evaluationAlgorithm') or {}
     kind='judged' if c.get('hackathon') else 'simulation' if c.get('simulation') else 'code' if c.get('onlyAllowKernelSubmissions') else 'file'
@@ -102,6 +133,14 @@ def main():
                 if prior.get('board') and prior.get('medals')==a['medals']:a['board']=prior['board']
                 a['stale']=True
             time.sleep(.6)
+            if a.get('board'):
+                try:
+                    a['notebooks']=notebooks(a)
+                except (ValueError,requests.RequestException,KeyError,TypeError) as exc:
+                    print('::warning::Code '+a['slug']+' '+type(exc).__name__,flush=True)
+                    if prior.get('notebooks'):a['notebooks']=prior['notebooks']
+                    a['codeStale']=True
+                time.sleep(.6)
         if a['medals'] and a.get('board',{}).get('silver'):
             hist=prior.get('history',[])
             b=a['board']

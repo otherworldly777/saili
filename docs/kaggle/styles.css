@@ -35,3 +35,42 @@ h2{font-size:24px;letter-spacing:-.6px;line-height:1.34}h3{font-size:16px;margin
 @media(max-width:650px){.top{height:59px}.brand{font-size:18px;gap:6px}.brand b{display:none}.brand img{width:30px}nav{font-size:12px;gap:15px}nav button{gap:4px}nav svg{width:16px}.hero{margin:16px 0 12px;border-radius:15px}.art{background-size:auto 135px;background-position:right top;right:-13%}.heroIn{padding:20px 16px;min-height:170px}.eyebrow{font-size:9px;letter-spacing:1.2px;gap:6px}.eyebrow i{width:11px}h1{font-size:27px;margin:11px 0 6px}.intro{width:62%;line-height:1.65;font-size:12px}.intro strong{font-size:13px}.intro em{margin:0 1px}.sync{font-size:10px;gap:5px;flex-wrap:wrap;line-height:1.3;margin-top:12px}.divider{margin:0 1px}.sync #fresh{width:5px;height:5px}.sync #reload{width:19px;height:19px}.tabs{justify-content:space-between;gap:4px}.tabs button{font-size:13px;gap:5px}.tools{gap:8px}.tools .sort{width:137px}.tools select{font-size:12px;padding-left:32px}.search{min-width:0;padding:0 9px}.toolbar{gap:12px;margin-bottom:12px}.row{padding:15px 13px}.name button{font-size:16px}.identity{padding-right:44px;gap:9px}.icon{flex-basis:36px;height:38px}.why{font-size:11px}.value b{font-size:15px}.level{right:14px;top:17px}.acts{right:12px;bottom:9px}.date small{font-size:11px;margin-left:8px}.tips{font-size:12px}.date b{font-size:12px}footer{flex-direction:column-reverse;gap:18px}#inside{padding:18px}.paneltop{padding:0 16px}h2{font-size:20px}.grid>div{padding:11px}.grid b{font-size:13px}.stats b{font-size:16px}.links{gap:4px}.links a{padding:7px 9px}.calc{padding:9px}.calc input{padding:8px}.calc label{gap:6px}}
 @media(max-width:390px){.art{right:-16%;background-size:auto 119px}.intro{width:66%}.sync{font-size:9px}.tabs button{font-size:12px}.value b{font-size:14px}.value small{font-size:10px}.date small{font-size:10px}.date{padding-right:42px}}
 
+
+.nbcell,.nbscore{--signal:#62718a;min-width:0}
+.over{--signal:#08795c}.under{--signal:#c34820}.tie{--signal:#91600b}
+.nbcell a,.nbtop a,.nbrow{display:flex;align-items:center;gap:4px}
+.nbcell a{width:fit-content;max-width:100%;color:#22365d;padding-right:4px}
+.nbcell b,.nbscore b{font:650 17px "Segoe UI",Arial,sans-serif;letter-spacing:-.18px;overflow-wrap:anywhere;line-height:1.15}
+.nbcell a svg,.nbtop a svg,.nbrow svg{width:14px;height:14px;color:#7185a6}
+.nbcell a:hover,.nbtop a,.nbrow:hover,.nbcell a:hover svg{color:var(--blue)}
+.nbcell a:hover b{text-decoration:underline;text-underline-offset:3px}
+.nbcell small,.nbscore small{color:var(--signal);font-weight:600}
+.nbcell.muted{font-size:13px;color:#61728d}.nbcell.muted small{font-weight:400}
+.nbtop{display:flex;justify-content:space-between;align-items:center;margin:18px 0 10px}.nbtop h3{margin:0}.nbtop a{font-size:13px}
+.nbrow{border-top:1px solid var(--line);padding:12px 0;gap:10px;font-size:13px}
+.nbrow:nth-last-child(2){border-bottom:1px solid var(--line)}.nbrow:hover{background:#f8faff}
+.nbnum{background:#edf2fc;color:#38569b;font-weight:bold;min-width:22px;text-align:center;line-height:24px;border-radius:6px}
+.nbname{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:600;line-height:1.45}.nbname small{margin-top:2px}
+.nbscore{flex:none;text-align:right;max-width:34%}.nbscore b{font-size:15px}.nbscore small{margin-top:3px}
+@media(min-width:881px){
+.columns{grid-template-columns:6.6% 25.6% 11.1% 11.7% 13.6% 10.4% 15.6% 5.4%}
+.acts{gap:4px}
+}
+@media(min-width:881px) and (max-width:1120px){
+.columns{padding:14px 13px;grid-template-columns:6.2% 24.5% 11.5% 12% 13.5% 10.5% 16% 5.8%}
+.head{padding-block:0;font-size:12px}.row small{font-size:11px}.row .value b,.nbcell b{font-size:14px}
+.date b,.name button{font-size:13px}.identity{gap:8px;padding-right:7px}.icon{flex-basis:33px;height:35px;border-radius:10px}
+.acts{gap:0}.acts .star{width:28px}.level b{font-size:17px}
+}
+@media(max-width:880px){
+.nbcell{grid-column:1/-1;grid-row:3;display:flex;align-items:center;justify-content:flex-end;background:#f4f7fc;border-radius:8px;gap:9px;padding:9px 10px}
+.nbcell:before{content:"公开代码最优";margin-right:auto;color:#536781;font-size:12px;flex:none}
+.nbcell b{font-size:15px}.nbcell small{margin:0;font-size:12px}
+.nbcell a{padding-right:0}.date{border:0;padding-top:2px}.acts{bottom:11px}
+}
+@media(max-width:480px){
+.nbrow{gap:7px}.nbname{font-size:12px}.nbscore b{font-size:14px}.nbscore small{font-size:11px}
+.acts{bottom:8px}.nbcell{gap:5px;padding:9px 7px}.nbcell b{font-size:14px}.nbcell small{font-size:11px}
+}
+@media(max-width:370px){.nbcell:before{content:"公开代码"}.nbcell b{font-size:13px}}
+

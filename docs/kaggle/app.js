@@ -61,6 +61,33 @@ const rankSort=(a,b)=>Number(shut(a))-Number(shut(b))||Number(!!rankable(b))-Num
 function star(c){
  return '<button class="star '+(fav(c)?'marked':'')+'" data-star="'+c.id+'" aria-label="'+(fav(c)?'取消关注':'关注')+esc(c.title)+'" aria-pressed="'+fav(c)+'">'+ico('star',fav(c))+'</button>'
 }
+const codeLinks=c=>(c.notebooks?.top||[]).filter(x=>/^\/code\/[\w-]+\/[\w.-]+$/.test(x.path)&&Number.isFinite(+x.score))
+function gapToSilver(c,x){
+ const b=c.board
+ if(c.codeStale||c.stale)return ['muted','数据待刷新']
+ if(!c.medals||!b?.silver)return ['muted',c.medals?'银线待更新':'无奖牌线']
+ const f=+x-b.silver,d=b.higher?f:-f
+ if(d===0)return ['tie','银线同分']
+ const places=Math.min(14,Math.max(x.split('.')[1]?.length||0,b.silver.split('.')[1]?.length||0))
+ const gap=Math.abs(d).toFixed(places).replace(/(\.\d*?[1-9])0+$|\.0+$/,'$1')
+ return d>0?['over','超银线 '+gap]:['under','差 '+gap]
+}
+function codeCell(c){
+ const best=codeLinks(c)[0]
+ if(!best)return '<div class="nbcell muted"><span>'+(c.kind==='judged'?'不适用':c.codeStale?'待刷新':'暂无得分')+'</span></div>'
+ const [cls,t]=gapToSilver(c,best.score)
+ return '<div class="nbcell '+cls+'"><a href="https://www.kaggle.com'+esc(best.path)+'" target="_blank" rel="noopener noreferrer" title="打开公开代码 · '+esc(best.title)+'"><b>'+esc(best.score)+'</b>'+ico('out')+'</a><small>'+esc(t)+'</small></div>'
+}
+function codeDetails(c){
+ if(c.kind==='judged')return ''
+ const list=codeLinks(c)
+ return '<section class="notebooks"><div class="nbtop"><h3>高分公开代码</h3>'+external(link(c)+'/code','全部代码')+'</div>'+
+ (list.length?list.map((x,i)=>{
+  const [cls,gap]=gapToSilver(c,x.score)
+  return '<a class="nbrow" href="https://www.kaggle.com'+esc(x.path)+'" target="_blank" rel="noopener noreferrer"><span class="nbnum">'+(i+1)+'</span><span class="nbname">'+esc(x.title)+'<small>'+esc(x.path.split('/')[2])+'</small></span><span class="nbscore '+cls+'"><b>'+esc(x.score)+'</b><small>'+esc(gap)+'</small></span>'+ico('out')+'</a>'
+ }).join('')+'<p class="minor">'+(c.codeStale?'上次有效记录 · ':'')+cn(c.notebooks.at)+' · 取 Kaggle 为代码关联的最佳公开成绩。标题或当前版本可能不同，复跑不保证获得同分。</p>':
+ '<p class="minor">'+(c.codeStale?'本轮未能读取代码区，请打开全部代码查看。':'暂未取得带公开成绩的代码，未采用标题自报分数。')+'</p>')+'</section>'
+}
 function dateCell(c){
  const end=cn(c.end),entry=cn(c.entry)
  if(isOver(c))return '已结束<small>'+end.slice(0,10)+'</small>'
@@ -92,6 +119,7 @@ function draw(){
  '<div class="identity"><div class="icon '+icon+'">'+ico(icon)+'</div><div class="name"><button data-view="'+c.id+'">'+esc(name)+'</button><small>'+esc(tag)+' <i>·</i> '+esc(money(c))+'</small><small class="why">'+esc(why)+(c.stale?' · 数据待刷新':'')+'</small></div></div>'+
  '<div class="value" data-label="公开榜首">'+(b?'<b>'+esc(b.first)+'</b><small>'+(b.higher?'↑ 越高越好':'↓ 越低越好')+'</small>':c.kind==='judged'?'无分数榜':'暂无成绩')+'</div>'+
  '<div class="value cut" data-label="银牌线">'+(b?.silver&&c.medals?'<b>'+esc(b.silver)+'</b><small>'+(b.basis==='estimate'?'估计 ':'')+'第 '+num(b.rank)+' 名'+(b.belowTie?' · 同分':'')+'</small>':c.medals?'待更新':'不适用')+'</div>'+
+ codeCell(c)+
  '<div class="value teams" data-label="参赛队伍"><b>'+num(b?.n||c.teams||null)+'</b><small>'+(c.kind==='judged'?'参赛项目':c.daily?'每天 '+c.daily+' 次':'参赛队')+'</small></div>'+
  '<div class="date">'+dateCell(c)+'</div><div class="acts">'+star(c)+ico('right')+'</div></article>'
  }).join('')||'<div class="empty">'+(tab==='stars'&&!list.stars.length?'点比赛旁的星标，把关注的比赛保存在这里。':'未找到符合条件的赛事。')+'<button data-tab="medal">返回冲银榜</button></div>'
@@ -123,7 +151,7 @@ function detail(c){
  show('<div class="detailName"><h2 id="ptitle">'+esc(c.title)+'</h2>'+star(c)+'</div><p class="minor">'+esc(c.host)+' · '+esc(seg[c.segment]||'Kaggle')+' · '+esc(p[1])+'</p>'+
  '<div class="badges"><span>'+state+'</span><span>'+(c.medals?'奖牌赛':'无竞赛奖牌')+'</span><span>'+esc(money(c))+'</span></div>'+
  '<div class="links">'+external(base+'/overview','赛事主页')+(c.kind!=='judged'?external(base+'/leaderboard','公开榜'):'')+external(base+'/rules','规则')+'</div>'+
- (b?'<div class="grid stats">'+cell('公开榜首 '+(b.higher?'↑':'↓'),b.first)+cell('银牌线',m?b.silver:'不适用')+cell('银牌末位',m?'第 '+num(b.rank)+' 名':'不适用')+cell('上榜队伍',num(b.n))+'</div><p class="minor">'+(c.stale?'抓取失败，保留上次快照 · ':'')+'采集于 '+cn(b.at)+' · '+(b.higher?'高分优先':'低分优先')+'</p>':'<p>'+(c.kind==='judged'?'该项目没有可比较的公开分数榜。':'暂无可核实的公开成绩。')+'</p>')+extras+
+ (b?'<div class="grid stats">'+cell('公开榜首 '+(b.higher?'↑':'↓'),b.first)+cell('银牌线',m?b.silver:'不适用')+cell('银牌末位',m?'第 '+num(b.rank)+' 名':'不适用')+cell('上榜队伍',num(b.n))+'</div><p class="minor">'+(c.stale?'抓取失败，保留上次快照 · ':'')+'采集于 '+cn(b.at)+' · '+(b.higher?'高分优先':'低分优先')+'</p>':'<p>'+(c.kind==='judged'?'该项目没有可比较的公开分数榜。':'暂无可核实的公开成绩。')+'</p>')+codeDetails(c)+extras+
  '<h3>赛程 · 北京时间</h3><div class="grid">'+timeline+'</div><p class="minor">未单列表示未获取独立截止时间，请在赛事主页确认参赛条件。</p>'+
  '<h3>比赛信息</h3><div class="grid">'+cell('提交方式',typeNames[c.kind])+cell('评估指标',c.metric||'未单列')+cell('公开榜比例',c.public?c.public+'%':'未单列')+cell('队伍人数上限',c.teamSize||'未单列')+
  cell('每日提交上限',c.kind==='judged'?'见规则':c.daily||'未单列')+cell('最终计分提交数',c.final||'未单列')+cell('身份验证',c.verified?'需要':'以规则为准')+cell('总奖金 / 奖励',money(c))+
@@ -143,6 +171,7 @@ function rules(){
  '<h3>推荐指数</h3><p>从 100 分扣除以下六项。按技术门槛与公开榜风险给出通用建议，分数相同时优先显示先截止的比赛。</p>'+
  '<ul><li>技术门槛 0–35 分。按领域知识、开发和验证成本人工评估。新赛暂按代码赛 23 分、其他 20 分。</li><li>隐藏榜风险 0–22 分。按非公开部分比例增加，缺失时按 50% 暂估。</li><li>银线同分 0–15 分。同分队伍占比越高扣分越多，约 10% 时达到上限。</li><li>剩余时间 0–12 分。提交截止不足 60、35、21、10 天分别扣 3、6、9、12 分。</li><li>提交限制 0–6 分。每日能提交 10 次、5 次、3 次及以下分档，机会越少扣分越多。</li><li>竞争规模 0–10 分。按上榜队数的对数和可冲银名次占比计算，队伍越多、名额占比越小扣分越多。</li></ul>'+
  '<h3>银牌线与榜首</h3><p>取 Kaggle 公开榜第一名及最后一名带银牌标记的队伍，保留平台显示精度。若标记缺失，按上榜队数估算银牌末位，少于 250 队取前 20%，250–999 队取前 50 名，1000 队起取前 5%，小数向下取整。奖牌最终以官方结算为准。</p>'+
+ '<h3>公开代码与银牌线</h3><p>在各比赛的 Code 区按成绩优先查询，按评估方向选取首批结果中最多三份关联官方公开成绩的代码。首页显示最优一份，点击分数打开代码。低分优先时，分数越小越有利。按榜单显示精度比较，银线同分不代表已获得银牌。代码分数不参与推荐指数计算。</p>'+
  '<h3>数据范围与更新</h3><p>按 Kaggle 公开主目录收录已开放、未结束的项目，包括奖牌赛、练习赛及部分评审活动。未覆盖全部社区和私有比赛。每日北京时间 08:17 计划同步，平台排队可能延迟。网页每 5 分钟重读一次快照，收藏仅存本机。</p><div class="links">'+external('https://www.kaggle.com/progression/competitions','Kaggle 奖牌规则')+'</div>','排名方法')
 }
 function toast(s){$('#toast').textContent=s;$('#toast').style.display='block';clearTimeout(tm);tm=setTimeout(()=>$('#toast').style.display='none',2600)}
@@ -172,6 +201,7 @@ document.addEventListener('click',e=>{
  if(['criteria','explain'].includes(b?.id))return rules()
  if(['reload','retry'].includes(b?.id))return sync(true)
  if(b?.id==='close'||e.target===panel)return panel.close()
+ if(e.target.closest('a'))return
  const row=e.target.closest('article');if(row){const c=snap.items.find(x=>x.id===+row.dataset.id);history.replaceState(null,'','#'+c.slug);detail(c)}
 })
 panel.onclose=()=>{openId=null;history.replaceState(null,'',location.pathname)}
