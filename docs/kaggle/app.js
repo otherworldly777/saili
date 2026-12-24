@@ -100,9 +100,9 @@ function draw(){
  const list={medal,other,all:active,stars:items.filter(fav)}
  $('#summary').innerHTML='<strong>'+medal.length+'</strong> 场奖牌赛 <em>·</em> '+active.length+' 项进行中 <em>·</em> 按冲银难度与备赛时间排序'
  $('#stamp').textContent='更新于 '+cn(snap.updated)
- const stale=Date.now()-Date.parse(snap.updated)>36*3600000
+ const stale=Date.now()-Date.parse(snap.updated)>6*3600000
  $('#fresh').classList.toggle('late',stale||!!snap.failed?.length)
- $('#message').textContent=(stale?'更新已超过 36 小时，请核对官网。 ':'')+(snap.failed?.length?snap.failed.length+' 项榜单暂未更新，已标注。':'')
+ $('#message').textContent=(stale?'更新已超过 6 小时，请核对官网。 ':'')+(snap.failed?.length?snap.failed.length+' 项榜单暂未更新，已标注。':'')
  $('#stars').textContent=list.stars.length
  $('#favorites').classList.toggle('on',tab==='stars')
  $('#tabs').innerHTML=Object.entries({medal:'冲银推荐',other:'非奖牌赛',all:'全部项目'}).map(([k,t])=>'<button data-tab="'+k+'" aria-pressed="'+(k===tab)+'" class="'+(k===tab?'on':'')+'">'+t+' <span>'+list[k].length+'</span></button>').join('')
@@ -172,7 +172,7 @@ function rules(){
  '<ul><li>技术门槛 0–35 分。按领域知识、开发和验证成本人工评估。新赛暂按代码赛 23 分、其他 20 分。</li><li>隐藏榜风险 0–22 分。按非公开部分比例增加，缺失时按 50% 暂估。</li><li>银线同分 0–15 分。同分队伍占比越高扣分越多，约 10% 时达到上限。</li><li>剩余时间 0–12 分。提交截止不足 60、35、21、10 天分别扣 3、6、9、12 分。</li><li>提交限制 0–6 分。每日能提交 10 次、5 次、3 次及以下分档，机会越少扣分越多。</li><li>竞争规模 0–10 分。按上榜队数的对数和可冲银名次占比计算，队伍越多、名额占比越小扣分越多。</li></ul>'+
  '<h3>银牌线与榜首</h3><p>取 Kaggle 公开榜第一名及最后一名带银牌标记的队伍，保留平台显示精度。若标记缺失，按上榜队数估算银牌末位，少于 250 队取前 20%，250–999 队取前 50 名，1000 队起取前 5%，小数向下取整。奖牌最终以官方结算为准。</p>'+
  '<h3>公开代码与银牌线</h3><p>在各比赛的 Code 区按成绩优先查询，按评估方向选取首批结果中最多三份关联官方公开成绩的代码。首页显示最优一份，点击分数打开代码。低分优先时，分数越小越有利。按榜单显示精度比较，银线同分不代表已获得银牌。代码分数不参与推荐指数计算。</p>'+
- '<h3>数据范围与更新</h3><p>按 Kaggle 公开主目录收录已开放、未结束的项目，包括奖牌赛、练习赛及部分评审活动。未覆盖全部社区和私有比赛。每日北京时间 08:17 计划同步，平台排队可能延迟。网页每 5 分钟重读一次快照，收藏仅存本机。</p><div class="links">'+external('https://www.kaggle.com/progression/competitions','Kaggle 奖牌规则')+'</div>','排名方法')
+ '<h3>数据范围与更新</h3><p>按 Kaggle 公开主目录收录已开放、未结束的项目，包括奖牌赛、练习赛及部分评审活动。未覆盖全部社区和私有比赛。每 2 小时同步一次，计划在北京时间偶数小时的第 17 分钟运行，平台排队可能延迟。历史记录保留每天最新的一次结果。网页每 5 分钟重读一次快照，收藏仅存本机。</p><div class="links">'+external('https://www.kaggle.com/progression/competitions','Kaggle 奖牌规则')+'</div>','排名方法')
 }
 function toast(s){$('#toast').textContent=s;$('#toast').style.display='block';clearTimeout(tm);tm=setTimeout(()=>$('#toast').style.display='none',2600)}
 async function sync(manual=false){
