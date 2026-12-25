@@ -71,6 +71,28 @@ def standings(c,data):
             b['silverCount']=len(silver)
     return b
 
+UNIT_METRICS = {
+    'balanced accuracy score', 'categorization accuracy', 'accuracy',
+    'roc auc score', 'f-score (micro)', 'f-score (macro)',
+}
+
+def valid_code_score(a, value):
+    # The code API can attach an unrelated score even with a matching competition ID.
+    # Check the unrounded value. Custom metrics and simulations can legitimately exceed 1.
+    if value is None:
+        return False
+    metric = (a.get('metric') or '').strip().casefold()
+    if metric in UNIT_METRICS:
+        return 0 <= value <= 1
+    return True
+
+def previous_notebooks(a, prior):
+    old = prior.get('notebooks')
+    if not old:
+        return None
+    top = [row for row in old.get('top', []) if valid_code_score(a, number(row.get('score')))]
+    return {**old, 'top':top} if top else None
+
 def ranked_notebooks(a, data):
     board=a['board']
     places=max(0,-number(board.get('silver',board['first'])).as_tuple().exponent)
@@ -86,6 +108,9 @@ def ranked_notebooks(a, data):
         refs=[s.get('reference',{}).get('sourceId') for s in k.get('dataSources',[])
               if s.get('dataSourceUrl','').startswith('/competitions/')]
         if refs and (len(set(refs))!=1 or a['id'] not in refs):
+            continue
+        if not valid_code_score(a, value):
+            print(f"::warning::Skipping out-of-range notebook score for {a['slug']}: {value}",flush=True)
             continue
         seen.add(path)
         rows.append({'score':format(value,'.%df'%places),'path':path,'title':k.get('title','')[:160] or path.split('/')[-1]})
@@ -138,7 +163,8 @@ def main():
                     a['notebooks']=notebooks(a)
                 except (ValueError,requests.RequestException,KeyError,TypeError) as exc:
                     print('::warning::Code '+a['slug']+' '+type(exc).__name__,flush=True)
-                    if prior.get('notebooks'):a['notebooks']=prior['notebooks']
+                    fallback=previous_notebooks(a,prior)
+                    if fallback:a['notebooks']=fallback
                     a['codeStale']=True
                 time.sleep(.6)
         if a['medals'] and a.get('board',{}).get('silver'):

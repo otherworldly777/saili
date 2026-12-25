@@ -234,13 +234,8 @@
         "silverCount": 538
       },
       "notebooks": {
-        "at": "2026-12-25T02:15:13Z",
+        "at": "2026-12-25T02:36:41Z",
         "top": [
-          {
-            "score": "22.061",
-            "path": "/code/dosssi4nzk/how-to-hit-0-769-verified-name-that-llm",
-            "title": "How to Hit 0.769 Verified | Name That LLM"
-          },
           {
             "score": "0.773",
             "path": "/code/areebbb/0-773-who-wrote-it",
@@ -250,6 +245,11 @@
             "score": "0.773",
             "path": "/code/romantamrazov/name-that-llm-who-am-i-2",
             "title": "Name That LLM | Who am I 2?"
+          },
+          {
+            "score": "0.773",
+            "path": "/code/omerfarukmerey/0-773-four-bi-cluster-readers-gemma-4-31b-nf4",
+            "title": "0.773 | Four Bi-Cluster Readers + Gemma-4 31B NF4"
           }
         ]
       },
