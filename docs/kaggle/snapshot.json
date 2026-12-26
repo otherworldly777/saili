@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:18:41Z",
+  "updated": "2026-12-26T18:21:50Z",
   "items": [
     {
       "id": 161954,
@@ -18,7 +18,7 @@
       "public": 50,
       "daily": 5,
       "final": 2,
-      "teams": 5723,
+      "teams": 5736,
       "teamSize": 5,
       "verified": true,
       "cpu": 540,
@@ -29,29 +29,29 @@
         "clarification": "Main leaderboard: $100k; Additional prizes: $50k"
       },
       "tags": [
-        "physics",
         "computer science",
+        "physics",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-26T16:18:07Z",
-        "n": 5723,
+        "at": "2026-12-26T18:21:20Z",
+        "n": 5736,
         "first": "38.08534",
         "higher": true,
         "median": "33.29012",
-        "silver": "33.96897",
+        "silver": "33.96912",
         "rank": 286,
         "basis": "badge",
-        "tied": 1,
-        "belowTie": false,
+        "tied": 2,
+        "belowTie": true,
         "edge": 286,
-        "target": "33.97823",
+        "target": "33.97854",
         "targetRank": 228,
         "gold": 21,
         "silverCount": 265
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:08Z",
+        "at": "2026-12-26T18:21:21Z",
         "top": [
           {
             "score": "33.96825",
@@ -102,9 +102,9 @@
         [
           "2026-12-27",
           "38.08534",
-          "33.96897",
+          "33.96912",
           286,
-          5723
+          5736
         ]
       ]
     },
@@ -125,7 +125,7 @@
       "public": 50,
       "daily": 1,
       "final": 2,
-      "teams": 3683,
+      "teams": 3693,
       "teamSize": 5,
       "verified": true,
       "cpu": 540,
@@ -140,8 +140,8 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-26T16:18:09Z",
-        "n": 3683,
+        "at": "2026-12-26T18:21:22Z",
+        "n": 3694,
         "first": "0.588",
         "higher": true,
         "median": "0.332",
@@ -151,13 +151,13 @@
         "tied": 12,
         "belowTie": true,
         "edge": 184,
-        "target": "0.418",
+        "target": "0.419",
         "targetRank": 147,
         "gold": 17,
         "silverCount": 167
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:10Z",
+        "at": "2026-12-26T18:21:23Z",
         "top": [
           {
             "score": "0.429",
@@ -210,7 +210,7 @@
           "0.588",
           "0.414",
           184,
-          3683
+          3694
         ]
       ]
     },
@@ -231,7 +231,7 @@
       "public": 40,
       "daily": 5,
       "final": 2,
-      "teams": 11632,
+      "teams": 11646,
       "teamSize": 5,
       "verified": true,
       "cpu": 540,
@@ -245,24 +245,24 @@
         "balanced accuracy score"
       ],
       "board": {
-        "at": "2026-12-26T16:18:11Z",
-        "n": 11632,
+        "at": "2026-12-26T18:21:24Z",
+        "n": 11646,
         "first": "0.866",
         "higher": true,
         "median": "0.681",
         "silver": "0.775",
-        "rank": 581,
+        "rank": 582,
         "basis": "badge",
-        "tied": 390,
+        "tied": 376,
         "belowTie": true,
-        "edge": 581,
-        "target": "0.775",
-        "targetRank": 464,
+        "edge": 582,
+        "target": "0.776",
+        "targetRank": 465,
         "gold": 33,
-        "silverCount": 548
+        "silverCount": 549
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:12Z",
+        "at": "2026-12-26T18:21:24Z",
         "top": [
           {
             "score": "0.776",
@@ -314,8 +314,8 @@
           "2026-12-27",
           "0.866",
           "0.775",
-          581,
-          11632
+          582,
+          11646
         ]
       ]
     },
@@ -336,7 +336,7 @@
       "public": 35,
       "daily": 3,
       "final": 2,
-      "teams": 4128,
+      "teams": 4151,
       "teamSize": 5,
       "verified": true,
       "cpu": 540,
@@ -347,30 +347,30 @@
       },
       "tags": [
         "cancer",
-        "tabular",
         "healthcare",
         "medicine",
+        "tabular",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-26T16:18:13Z",
-        "n": 4128,
+        "at": "2026-12-26T18:21:25Z",
+        "n": 4153,
         "first": "0.82",
         "higher": true,
         "median": "0.70",
         "silver": "0.72",
-        "rank": 206,
+        "rank": 207,
         "basis": "badge",
-        "tied": 643,
+        "tied": 637,
         "belowTie": true,
-        "edge": 206,
-        "target": "0.72",
-        "targetRank": 164,
+        "edge": 207,
+        "target": "0.73",
+        "targetRank": 165,
         "gold": 18,
-        "silverCount": 188
+        "silverCount": 189
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:14Z",
+        "at": "2026-12-26T18:21:26Z",
         "top": [
           {
             "score": "0.73",
@@ -422,8 +422,8 @@
           "2026-12-27",
           "0.82",
           "0.72",
-          206,
-          4128
+          207,
+          4153
         ]
       ]
     },
@@ -444,7 +444,7 @@
       "public": 100,
       "daily": 100,
       "final": 2,
-      "teams": 7662,
+      "teams": 7684,
       "teamSize": 5,
       "verified": true,
       "cpu": null,
@@ -455,43 +455,43 @@
         "clarification": "Includes Rudolph Prize ($10,000). See \"Overview\" for details. "
       },
       "tags": [
+        "optimization",
         "holidays and cultural events",
         "competition metric",
-        "optimization",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-26T16:18:15Z",
-        "n": 7662,
-        "first": "118211",
+        "at": "2026-12-26T18:21:27Z",
+        "n": 7685,
+        "first": "118199",
         "higher": false,
-        "median": "125065",
-        "silver": "123671",
-        "rank": 383,
+        "median": "125064",
+        "silver": "123664",
+        "rank": 384,
         "basis": "badge",
         "tied": 2,
         "belowTie": false,
-        "edge": 383,
-        "target": "123616",
-        "targetRank": 306,
+        "edge": 384,
+        "target": "123611",
+        "targetRank": 307,
         "gold": 25,
-        "silverCount": 358
+        "silverCount": 359
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:16Z",
+        "at": "2026-12-26T18:21:28Z",
         "top": [
           {
-            "score": "123728",
+            "score": "123725",
             "path": "/code/alexchilton/rudolph-the-red-nosed-register-allocator",
             "title": "Rudolph the Red-Nosed Register Allocator"
           },
           {
-            "score": "123728",
-            "path": "/code/ozertuu/santa-2026-public-frontier-lb-123-728",
-            "title": "Santa 2026 | Public Frontier | LB 123,728"
+            "score": "123725",
+            "path": "/code/ozertuu/santa-2026-public-frontier-lb-123-725",
+            "title": "Santa 2026 | Public Frontier | LB 123,725"
           },
           {
-            "score": "123728",
+            "score": "123725",
             "path": "/code/prvsiyan/santa-is-not-happy",
             "title": "Santa is not happy"
           }
@@ -528,10 +528,10 @@
         ],
         [
           "2026-12-27",
-          "118211",
-          "123671",
-          383,
-          7662
+          "118199",
+          "123664",
+          384,
+          7685
         ]
       ]
     },
@@ -552,7 +552,7 @@
       "public": 100,
       "daily": 5,
       "final": 6,
-      "teams": 1487,
+      "teams": 1488,
       "teamSize": 1,
       "verified": false,
       "cpu": null,
@@ -567,14 +567,14 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-26T16:18:16Z",
-        "n": 1487,
+        "at": "2026-12-26T18:21:29Z",
+        "n": 1488,
         "first": "1.00000",
         "higher": true,
         "median": "0.98853"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:17Z",
+        "at": "2026-12-26T18:21:30Z",
         "top": [
           {
             "score": "1.00000",
@@ -611,7 +611,7 @@
       "public": 100,
       "daily": 10,
       "final": 5,
-      "teams": 10266,
+      "teams": 10287,
       "teamSize": 10,
       "verified": false,
       "cpu": null,
@@ -620,20 +620,20 @@
         "id": "KNOWLEDGE"
       },
       "tags": [
-        "beginner",
-        "tabular",
         "binary classification",
+        "tabular",
+        "beginner",
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-26T16:18:19Z",
-        "n": 10267,
+        "at": "2026-12-26T18:21:30Z",
+        "n": 10287,
         "first": "1.00000",
         "higher": true,
         "median": "0.77511"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:20Z",
+        "at": "2026-12-26T18:21:31Z",
         "top": [
           {
             "score": "1.00000",
@@ -670,7 +670,7 @@
       "public": 100,
       "daily": 10,
       "final": 5,
-      "teams": 4277,
+      "teams": 4283,
       "teamSize": 10,
       "verified": false,
       "cpu": null,
@@ -684,14 +684,14 @@
         "rmsle"
       ],
       "board": {
-        "at": "2026-12-26T16:18:21Z",
-        "n": 4277,
+        "at": "2026-12-26T18:21:32Z",
+        "n": 4283,
         "first": "0.00000",
         "higher": false,
-        "median": "0.12895"
+        "median": "0.12894"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:21Z",
+        "at": "2026-12-26T18:21:33Z",
         "top": [
           {
             "score": "0.00000",
@@ -728,7 +728,7 @@
       "public": 50,
       "daily": 40,
       "final": 2,
-      "teams": 3405,
+      "teams": 3413,
       "teamSize": 20,
       "verified": false,
       "cpu": null,
@@ -740,14 +740,14 @@
         "mae"
       ],
       "board": {
-        "at": "2026-12-26T16:18:22Z",
-        "n": 3405,
+        "at": "2026-12-26T18:21:34Z",
+        "n": 3413,
         "first": "0.00000",
         "higher": false,
         "median": "20928.54621"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:23Z",
+        "at": "2026-12-26T18:21:35Z",
         "top": [
           {
             "score": "0.00000",
@@ -797,29 +797,29 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-26T16:18:24Z",
+        "at": "2026-12-26T18:21:35Z",
         "n": 366,
-        "first": "1218.2",
+        "first": "1197.7",
         "higher": true,
-        "median": "646.9"
+        "median": "646.1"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:25Z",
+        "at": "2026-12-26T18:21:36Z",
         "top": [
           {
-            "score": "1160.2",
-            "path": "/code/sch0118/connectx-893",
-            "title": "ConnectX 先手必勝：893 萬局窮舉證明，後手專抓對手失誤"
+            "score": "1152.7",
+            "path": "/code/sch0118/connectx-always-wins-going-first-hunts-errors",
+            "title": "ConnectX: Always Wins Going First, Hunts Errors"
           },
           {
-            "score": "1157.9",
+            "score": "1150.1",
             "path": "/code/ozertuu/2swap-s-connect4-starter-notebook",
             "title": "2swap's Connect4 Starter Notebook"
           },
           {
-            "score": "1140.9",
-            "path": "/code/sch0118/connectx-always-wins-going-first-hunts-errors",
-            "title": "ConnectX: Always Wins Going First, Hunts Errors"
+            "score": "1140.8",
+            "path": "/code/sch0118/connectx-893",
+            "title": "ConnectX 先手必勝：893 萬局窮舉證明，後手專抓對手失誤"
           }
         ]
       }
@@ -841,7 +841,7 @@
       "public": 100,
       "daily": 5,
       "final": 2,
-      "teams": 814,
+      "teams": 815,
       "teamSize": 5,
       "verified": false,
       "cpu": null,
@@ -851,19 +851,19 @@
       },
       "tags": [
         "nlp",
-        "text",
         "binary classification",
+        "text",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-26T16:18:25Z",
-        "n": 814,
+        "at": "2026-12-26T18:21:37Z",
+        "n": 815,
         "first": "1.00000",
         "higher": true,
-        "median": "0.81060"
+        "median": "0.81029"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:26Z",
+        "at": "2026-12-26T18:21:37Z",
         "top": [
           {
             "score": "1.00000",
@@ -900,7 +900,7 @@
       "public": 100,
       "daily": 5,
       "final": 2,
-      "teams": 124,
+      "teams": 125,
       "teamSize": 5,
       "verified": false,
       "cpu": 180,
@@ -909,19 +909,19 @@
         "id": "KNOWLEDGE"
       },
       "tags": [
-        "image",
         "multiclass classification",
+        "image",
         "fscoremacro"
       ],
       "board": {
-        "at": "2026-12-26T16:18:27Z",
-        "n": 124,
+        "at": "2026-12-26T18:21:38Z",
+        "n": 125,
         "first": "0.99072",
         "higher": true,
-        "median": "0.90634"
+        "median": "0.90482"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:28Z",
+        "at": "2026-12-26T18:21:39Z",
         "top": [
           {
             "score": "0.98534",
@@ -967,20 +967,20 @@
         "id": "KNOWLEDGE"
       },
       "tags": [
-        "nlp",
         "text",
         "multiclass classification",
+        "nlp",
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-26T16:18:29Z",
+        "at": "2026-12-26T18:21:40Z",
         "n": 129,
         "first": "1.00000",
         "higher": true,
         "median": "0.69528"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:29Z",
+        "at": "2026-12-26T18:21:40Z",
         "top": [
           {
             "score": "1.00000",
@@ -1026,20 +1026,20 @@
         "id": "KNOWLEDGE"
       },
       "tags": [
+        "tabular",
         "beginner",
         "time series analysis",
-        "tabular",
         "rmsle"
       ],
       "board": {
-        "at": "2026-12-26T16:18:30Z",
+        "at": "2026-12-26T18:21:41Z",
         "n": 1357,
         "first": "0.32229",
         "higher": false,
         "median": "0.38958"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:31Z",
+        "at": "2026-12-26T18:21:42Z",
         "top": [
           {
             "score": "0.36968",
@@ -1076,7 +1076,7 @@
       "public": 100,
       "daily": 10,
       "final": 5,
-      "teams": 2320,
+      "teams": 2324,
       "teamSize": 10,
       "verified": false,
       "cpu": null,
@@ -1085,20 +1085,20 @@
         "id": "KNOWLEDGE"
       },
       "tags": [
-        "beginner",
-        "tabular",
         "binary classification",
+        "tabular",
+        "beginner",
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2026-12-26T16:18:32Z",
-        "n": 2320,
+        "at": "2026-12-26T18:21:43Z",
+        "n": 2324,
         "first": "0.96539",
         "higher": true,
         "median": "0.80430"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:33Z",
+        "at": "2026-12-26T18:21:43Z",
         "top": [
           {
             "score": "0.82861",
@@ -1149,14 +1149,14 @@
         "log loss"
       ],
       "board": {
-        "at": "2026-12-26T16:18:33Z",
+        "at": "2026-12-26T18:21:44Z",
         "n": 514,
         "first": "0.79954",
         "higher": false,
         "median": "0.99852"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:34Z",
+        "at": "2026-12-26T18:21:45Z",
         "top": [
           {
             "score": "0.81918",
@@ -1193,7 +1193,7 @@
       "public": 20,
       "daily": 5,
       "final": 2,
-      "teams": 2979,
+      "teams": 2988,
       "teamSize": 3,
       "verified": false,
       "cpu": null,
@@ -1208,14 +1208,14 @@
         "roc auc score"
       ],
       "board": {
-        "at": "2026-12-26T16:18:35Z",
-        "n": 2979,
+        "at": "2026-12-26T18:21:45Z",
+        "n": 2989,
         "first": "0.84711",
         "higher": true,
-        "median": "0.83779"
+        "median": "0.83780"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:36Z",
+        "at": "2026-12-26T18:21:46Z",
         "top": [
           {
             "score": "0.84515",
@@ -1229,8 +1229,8 @@
           },
           {
             "score": "0.84515",
-            "path": "/code/proamari/s6e12-who-carries-the-stack-lb-0-84515",
-            "title": "S6E12 · Who Carries the Stack? | LB 0.84515"
+            "path": "/code/mzishran/s6e12-attrition-oof-calibrated-uncertainty-gated",
+            "title": "S6E12 Attrition: OOF-Calibrated Uncertainty-Gated "
           }
         ]
       }
@@ -1252,7 +1252,7 @@
       "public": null,
       "daily": 5,
       "final": null,
-      "teams": 1514,
+      "teams": 1516,
       "teamSize": 5,
       "verified": true,
       "cpu": null,
@@ -1262,9 +1262,9 @@
         "quantity": 100000
       },
       "tags": [
+        "data analytics",
         "football",
-        "sports",
-        "data analytics"
+        "sports"
       ]
     },
     {
@@ -1284,7 +1284,7 @@
       "public": 100,
       "daily": 10,
       "final": 1,
-      "teams": 3635,
+      "teams": 3644,
       "teamSize": 5,
       "verified": true,
       "cpu": null,
@@ -1301,29 +1301,29 @@
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-26T16:18:37Z",
-        "n": 3636,
+        "at": "2026-12-26T18:21:47Z",
+        "n": 3645,
         "first": "22.0205276772",
         "higher": false,
-        "median": "22.1928215397"
+        "median": "22.1928196669"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:39Z",
+        "at": "2026-12-26T18:21:48Z",
         "top": [
           {
-            "score": "22.0472765592",
-            "path": "/code/goodpjw2008/squares-in-squares-hopper-records-lb-22-04728",
-            "title": "Squares in Squares | Hopper Records | LB 22.04728"
+            "score": "22.0472764210",
+            "path": "/code/alessandrodaldossi/a-few-hints-from-1000-square-packings",
+            "title": "A Few Hints from 1000 Square Packings"
           },
           {
-            "score": "22.0472765592",
-            "path": "/code/leoprovorov/room-for-one-more-lb-22-04728",
-            "title": "🔲 Room for One More | LB 22.04728"
+            "score": "22.0472764210",
+            "path": "/code/seddiktrk/squares-in-squares-best-packings",
+            "title": "⏹️ Squares in Squares: Best Packings"
           },
           {
-            "score": "22.0472765592",
-            "path": "/code/proamari/anatomy-of-the-best-packings-lb-22-04728",
-            "title": "Anatomy of the Best Packings | LB 22.04728"
+            "score": "22.0472765563",
+            "path": "/code/akibshaikh07/squares-in-squares-22-047288-contact-search",
+            "title": "Squares in Squares | 22.047288 | Contact Search"
           }
         ]
       }
@@ -1345,7 +1345,7 @@
       "public": null,
       "daily": 5,
       "final": 2,
-      "teams": 1194,
+      "teams": 1198,
       "teamSize": 5,
       "verified": false,
       "cpu": null,
@@ -1354,35 +1354,35 @@
         "id": "SWAG"
       },
       "tags": [
+        "reinforcement learning",
         "games",
         "artificial intelligence",
-        "reinforcement learning",
         "custom metric"
       ],
       "board": {
-        "at": "2026-12-26T16:18:39Z",
-        "n": 1194,
-        "first": "1399.1",
+        "at": "2026-12-26T18:21:49Z",
+        "n": 1198,
+        "first": "1400.2",
         "higher": true,
-        "median": "689.0"
+        "median": "685.2"
       },
       "notebooks": {
-        "at": "2026-12-26T16:18:40Z",
+        "at": "2026-12-26T18:21:50Z",
         "top": [
           {
-            "score": "1007.4",
+            "score": "1010.7",
             "path": "/code/mansiaggarwal88/ptcg-ladder-to-arena-which-top-deck-wins-lb-928",
             "title": "PTCG Ladder to Arena: Which Top Deck Wins | LB 928"
           },
           {
-            "score": "952.5",
+            "score": "961.0",
             "path": "/code/ryuenk/ptcg-lb-1053-agent-ladder-eda-win-prob-model",
             "title": "PTCG | LB 1053 Agent + Ladder EDA + Win-Prob Model"
           },
           {
-            "score": "894.2",
-            "path": "/code/matterhorn3838/pokemon-challenge-ultra-900",
-            "title": "Pokemon Challenge Ultra 900++"
+            "score": "895.8",
+            "path": "/code/busyaprime/lb-1074-1-same-agent-as-public-1-better-deck",
+            "title": "LB 1074.1 · Same Agent as Public #1, Better Deck"
           }
         ]
       }
@@ -1404,7 +1404,7 @@
       "public": null,
       "daily": 1,
       "final": null,
-      "teams": 491,
+      "teams": 492,
       "teamSize": 5,
       "verified": true,
       "cpu": null,
@@ -1414,10 +1414,10 @@
         "quantity": 400000
       },
       "tags": [
+        "agentic",
         "engineering",
-        "nlp",
         "model comparison",
-        "agentic"
+        "nlp"
       ]
     },
     {
@@ -1437,7 +1437,7 @@
       "public": null,
       "daily": 5,
       "final": null,
-      "teams": 277,
+      "teams": 280,
       "teamSize": 5,
       "verified": true,
       "cpu": null,
