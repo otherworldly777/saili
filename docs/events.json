@@ -6,7 +6,7 @@
       "code": "B-24",
       "title": "全国大学生计算机系统能力大赛",
       "track": "2026 操作系统设计赛 · 中西部与华南区域赛",
-      "state": "报名期内",
+      "state": "已截止",
       "from": "2026-10-10",
       "to": "2026-12-27",
       "time": "23:59",
@@ -21,7 +21,7 @@
           "https://course.educg.net/pages/contest/contest.jsp?contestCID=0&contestID=gR2x_AABPV0&my=false"
         ]
       ],
-      "verified": "2026-12-19"
+      "verified": "2026-12-28"
     },
     {
       "id": "c2",
@@ -1885,6 +1885,24 @@
         [
           "ICPC 北京总部 · 公告",
           "https://icpc.pku.edu.cn/tzgg/"
+        ]
+      ],
+      "verified": "2026-12-28"
+    },
+    {
+      "id": "c91",
+      "code": "B-24",
+      "title": "全国大学生计算机系统能力大赛",
+      "track": "2027 · 智能计算创新设计赛（先导杯）",
+      "state": "待核实",
+      "from": "待核实",
+      "to": "待核实",
+      "time": null,
+      "note": "湖南科技大学已启动 2027 校内选拔，设置系统优化、大模型部署与性能优化、AI 作品创新应用三个校选赛道；其 2026 年 12 月 20 日材料截止仅适用于该校。全国报名、重庆赛区及重邮校选日期待核实。",
+      "links": [
+        [
+          "湖南科技大学 · 2027 系统能力大赛校选",
+          "https://cxcyxy.hnust.edu.cn/cxcyds/68dc1e282e7344babf0abc2b91269da7.htm"
         ]
       ],
       "verified": "2026-12-28"
