@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "id": "c1",
@@ -1906,6 +1906,28 @@
         ]
       ],
       "verified": "2026-12-28"
+    },
+    {
+      "id": "c92",
+      "code": "B-02",
+      "title": "全国大学生信息安全竞赛",
+      "track": "2027 · 校内选拔（创新实践能力赛）",
+      "state": "待核实",
+      "from": "待核实",
+      "to": "待核实",
+      "time": null,
+      "note": "东北大学秦皇岛分校已发布 2027 年校内选拔通知，要求按校内组织参加全国大学生信息安全竞赛；该校通知未给出全国统一报名截止，重庆赛区及重邮校选日期待核实。",
+      "links": [
+        [
+          "东北大学秦皇岛分校 · 2027 CISCN 校选",
+          "https://cxcyzx.neuq.edu.cn/info/1055/6557.htm"
+        ],
+        [
+          "竞赛官网",
+          "http://www.ciscn.cn/competition/securityCompetition?compet_id=47"
+        ]
+      ],
+      "verified": "2026-12-29"
     }
   ]
 }
