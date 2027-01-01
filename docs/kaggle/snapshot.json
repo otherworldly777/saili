@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:21:31Z",
+  "updated": "2027-01-01T12:16:12Z",
   "items": [
     {
       "id": 161954,
@@ -18,7 +18,7 @@
       "public": 50,
       "daily": 5,
       "final": 2,
-      "teams": 6210,
+      "teams": 6215,
       "teamSize": 5,
       "verified": true,
       "cpu": 540,
@@ -34,24 +34,24 @@
         "custom metric"
       ],
       "board": {
-        "at": "2027-01-01T10:21:03Z",
-        "n": 6210,
+        "at": "2027-01-01T12:15:39Z",
+        "n": 6217,
         "first": "38.59177",
         "higher": true,
         "median": "33.58106",
-        "silver": "34.05733",
+        "silver": "34.05783",
         "rank": 310,
         "basis": "badge",
         "tied": 1,
         "belowTie": false,
         "edge": 310,
-        "target": "34.08775",
+        "target": "34.09088",
         "targetRank": 248,
         "gold": 22,
         "silverCount": 288
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:03Z",
+        "at": "2027-01-01T12:15:40Z",
         "top": [
           {
             "score": "34.03634",
@@ -137,9 +137,9 @@
         [
           "2027-01-01",
           "38.59177",
-          "34.05733",
+          "34.05783",
           310,
-          6210
+          6217
         ]
       ]
     },
@@ -160,7 +160,7 @@
       "public": 50,
       "daily": 1,
       "final": 2,
-      "teams": 4181,
+      "teams": 4190,
       "teamSize": 5,
       "verified": true,
       "cpu": 540,
@@ -170,13 +170,13 @@
         "quantity": 50000
       },
       "tags": [
-        "agentic",
         "games",
+        "agentic",
         "custom metric"
       ],
       "board": {
-        "at": "2027-01-01T10:21:04Z",
-        "n": 4181,
+        "at": "2027-01-01T12:15:41Z",
+        "n": 4190,
         "first": "0.598",
         "higher": true,
         "median": "0.335",
@@ -184,7 +184,7 @@
         "rank": 209,
         "basis": "badge",
         "tied": 7,
-        "belowTie": false,
+        "belowTie": true,
         "edge": 209,
         "target": "0.421",
         "targetRank": 167,
@@ -192,7 +192,7 @@
         "silverCount": 191
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:05Z",
+        "at": "2027-01-01T12:15:41Z",
         "top": [
           {
             "score": "0.429",
@@ -280,7 +280,7 @@
           "0.598",
           "0.417",
           209,
-          4181
+          4190
         ]
       ]
     },
@@ -301,7 +301,7 @@
       "public": 40,
       "daily": 5,
       "final": 2,
-      "teams": 12534,
+      "teams": 12545,
       "teamSize": 5,
       "verified": true,
       "cpu": 540,
@@ -315,24 +315,24 @@
         "balanced accuracy score"
       ],
       "board": {
-        "at": "2027-01-01T10:21:06Z",
-        "n": 12534,
+        "at": "2027-01-01T12:15:43Z",
+        "n": 12545,
         "first": "0.893",
         "higher": true,
         "median": "0.701",
         "silver": "0.796",
-        "rank": 626,
+        "rank": 627,
         "basis": "badge",
-        "tied": 694,
+        "tied": 728,
         "belowTie": true,
-        "edge": 626,
+        "edge": 627,
         "target": "0.796",
-        "targetRank": 500,
+        "targetRank": 501,
         "gold": 35,
-        "silverCount": 591
+        "silverCount": 592
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:07Z",
+        "at": "2027-01-01T12:15:44Z",
         "top": [
           {
             "score": "0.797",
@@ -340,14 +340,14 @@
             "title": "0.797 | Retrained Readers and Close-Call Writer"
           },
           {
-            "score": "0.796",
-            "path": "/code/areebbb/0-796-six-replies-four-readers",
-            "title": "0.796 | Six Replies, Four Readers"
+            "score": "0.797",
+            "path": "/code/fjnulinweisong/0-797-fjnuslw-peer-rerank-no-extra-llm-passes",
+            "title": "0.797 | FJNUSLW | Peer Rerank, No Extra LLM Passes"
           },
           {
             "score": "0.796",
-            "path": "/code/dhananjayk2609/name-that-llm-style-fingerprints-llm-ensemble",
-            "title": "Name That LLM | Style Fingerprints + LLM Ensemble"
+            "path": "/code/areebbb/0-796-six-replies-four-readers",
+            "title": "0.796 | Six Replies, Four Readers"
           }
         ]
       },
@@ -419,8 +419,8 @@
           "2027-01-01",
           "0.893",
           "0.796",
-          626,
-          12534
+          627,
+          12545
         ]
       ]
     },
@@ -441,7 +441,7 @@
       "public": 35,
       "daily": 3,
       "final": 2,
-      "teams": 5333,
+      "teams": 5349,
       "teamSize": 5,
       "verified": true,
       "cpu": 540,
@@ -458,24 +458,24 @@
         "custom metric"
       ],
       "board": {
-        "at": "2027-01-01T10:21:08Z",
-        "n": 5335,
+        "at": "2027-01-01T12:15:45Z",
+        "n": 5349,
         "first": "0.87",
         "higher": true,
         "median": "0.70",
         "silver": "0.80",
-        "rank": 266,
+        "rank": 267,
         "basis": "badge",
-        "tied": 240,
+        "tied": 234,
         "belowTie": true,
-        "edge": 266,
+        "edge": 267,
         "target": "0.80",
-        "targetRank": 212,
+        "targetRank": 213,
         "gold": 20,
-        "silverCount": 246
+        "silverCount": 247
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:08Z",
+        "at": "2027-01-01T12:15:46Z",
         "top": [
           {
             "score": "0.81",
@@ -484,13 +484,13 @@
           },
           {
             "score": "0.81",
-            "path": "/code/prvsiyan/overfit-on-purpose-reading-the-leaderboard",
-            "title": "Overfit on Purpose: Reading the Leaderboard"
+            "path": "/code/matterhorn3838/novartis-frontier-program",
+            "title": "Novartis | Frontier Program"
           },
           {
-            "score": "0.80",
-            "path": "/code/leoprovorov/novartis-day-100-risk-set",
-            "title": "🔬 Novartis Day 100 Risk Set"
+            "score": "0.81",
+            "path": "/code/prvsiyan/overfit-on-purpose-reading-the-leaderboard",
+            "title": "Overfit on Purpose: Reading the Leaderboard"
           }
         ]
       },
@@ -562,8 +562,8 @@
           "2027-01-01",
           "0.87",
           "0.80",
-          266,
-          5335
+          267,
+          5349
         ]
       ]
     },
@@ -584,7 +584,7 @@
       "public": 100,
       "daily": 100,
       "final": 2,
-      "teams": 8391,
+      "teams": 8401,
       "teamSize": 5,
       "verified": true,
       "cpu": null,
@@ -595,45 +595,45 @@
         "clarification": "Includes Rudolph Prize ($10,000). See \"Overview\" for details. "
       },
       "tags": [
-        "holidays and cultural events",
         "competition metric",
+        "holidays and cultural events",
         "optimization",
         "custom metric"
       ],
       "board": {
-        "at": "2027-01-01T10:21:09Z",
-        "n": 8395,
+        "at": "2027-01-01T12:15:47Z",
+        "n": 8401,
         "first": "117976",
         "higher": false,
         "median": "124902",
-        "silver": "123303",
-        "rank": 419,
+        "silver": "123218",
+        "rank": 420,
         "basis": "badge",
-        "tied": 3,
+        "tied": 4,
         "belowTie": false,
-        "edge": 419,
-        "target": "123221",
-        "targetRank": 335,
+        "edge": 420,
+        "target": "123149",
+        "targetRank": 336,
         "gold": 26,
-        "silverCount": 393
+        "silverCount": 394
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:10Z",
+        "at": "2027-01-01T12:15:48Z",
         "top": [
           {
-            "score": "123514",
-            "path": "/code/omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-514",
-            "title": "Santa 2026 | How Programs Get Shorter | LB 123,514"
+            "score": "123256",
+            "path": "/code/penguin069/santa-elf-calculator-123277",
+            "title": "Santa Elf Calculator 123277"
           },
           {
-            "score": "123514",
-            "path": "/code/goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-514",
-            "title": "Santa 2026 | Gap-Guided GPU Rebuild | LB 123,514"
+            "score": "123267",
+            "path": "/code/ozertuu/santa-2026-public-frontier-lb-123-267",
+            "title": "Santa 2026 | Public Frontier | LB 123,267"
           },
           {
-            "score": "123514",
-            "path": "/code/dennis6886/santa-2026-elf-calculator-public-merge",
-            "title": "Santa 2026 Elf Calculator Public Merge"
+            "score": "123267",
+            "path": "/code/goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-267",
+            "title": "Santa 2026 | Gap-Guided GPU Rebuild | LB 123,267"
           }
         ]
       },
@@ -704,9 +704,9 @@
         [
           "2027-01-01",
           "117976",
-          "123303",
-          419,
-          8395
+          "123218",
+          420,
+          8401
         ]
       ]
     },
@@ -742,14 +742,14 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2027-01-01T10:21:11Z",
+        "at": "2027-01-01T12:15:49Z",
         "n": 1422,
         "first": "1.00000",
         "higher": true,
         "median": "0.98828"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:11Z",
+        "at": "2027-01-01T12:15:50Z",
         "top": [
           {
             "score": "1.00000",
@@ -786,7 +786,7 @@
       "public": 100,
       "daily": 10,
       "final": 5,
-      "teams": 10063,
+      "teams": 10076,
       "teamSize": 10,
       "verified": false,
       "cpu": null,
@@ -801,14 +801,14 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2027-01-01T10:21:12Z",
-        "n": 10063,
+        "at": "2027-01-01T12:15:51Z",
+        "n": 10076,
         "first": "1.00000",
         "higher": true,
         "median": "0.77511"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:13Z",
+        "at": "2027-01-01T12:15:52Z",
         "top": [
           {
             "score": "1.00000",
@@ -845,7 +845,7 @@
       "public": 100,
       "daily": 10,
       "final": 5,
-      "teams": 3994,
+      "teams": 3999,
       "teamSize": 10,
       "verified": false,
       "cpu": null,
@@ -859,14 +859,14 @@
         "rmsle"
       ],
       "board": {
-        "at": "2027-01-01T10:21:14Z",
-        "n": 3994,
+        "at": "2027-01-01T12:15:53Z",
+        "n": 3999,
         "first": "0.00000",
         "higher": false,
         "median": "0.12772"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:15Z",
+        "at": "2027-01-01T12:15:54Z",
         "top": [
           {
             "score": "0.00000",
@@ -903,7 +903,7 @@
       "public": 50,
       "daily": 40,
       "final": 2,
-      "teams": 3425,
+      "teams": 3427,
       "teamSize": 20,
       "verified": false,
       "cpu": null,
@@ -915,14 +915,14 @@
         "mae"
       ],
       "board": {
-        "at": "2027-01-01T10:21:16Z",
-        "n": 3425,
+        "at": "2027-01-01T12:15:55Z",
+        "n": 3427,
         "first": "0.00000",
         "higher": false,
         "median": "20928.54621"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:16Z",
+        "at": "2027-01-01T12:15:56Z",
         "top": [
           {
             "score": "0.00000",
@@ -959,7 +959,7 @@
       "public": null,
       "daily": 2,
       "final": 9,
-      "teams": 373,
+      "teams": 374,
       "teamSize": 5,
       "verified": false,
       "cpu": null,
@@ -972,29 +972,29 @@
         "custom metric"
       ],
       "board": {
-        "at": "2027-01-01T10:21:17Z",
-        "n": 373,
-        "first": "1197.1",
+        "at": "2027-01-01T12:15:56Z",
+        "n": 374,
+        "first": "1200.8",
         "higher": true,
-        "median": "670.0"
+        "median": "677.3"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:18Z",
+        "at": "2027-01-01T12:15:57Z",
         "top": [
           {
-            "score": "1170.8",
+            "score": "1172.1",
+            "path": "/code/sch0118/connectx-always-wins-going-first-hunts-errors",
+            "title": "ConnectX: Always Wins Going First, Hunts Errors"
+          },
+          {
+            "score": "1165.0",
             "path": "/code/ozertuu/2swap-s-connect4-starter-notebook",
             "title": "2swap's Connect4 Starter Notebook"
           },
           {
-            "score": "1168.9",
+            "score": "1150.3",
             "path": "/code/djcarljosephlee/connectx-exact-books-and-bounded-search",
             "title": "ConnectX Exact Books and Bounded Search"
-          },
-          {
-            "score": "1158.9",
-            "path": "/code/sch0118/connectx-always-wins-going-first-hunts-errors",
-            "title": "ConnectX: Always Wins Going First, Hunts Errors"
           }
         ]
       }
@@ -1031,14 +1031,14 @@
         "custom metric"
       ],
       "board": {
-        "at": "2027-01-01T10:21:18Z",
+        "at": "2027-01-01T12:15:58Z",
         "n": 827,
         "first": "1.00000",
         "higher": true,
         "median": "0.80999"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:19Z",
+        "at": "2027-01-01T12:15:59Z",
         "top": [
           {
             "score": "1.00000",
@@ -1089,14 +1089,14 @@
         "fscoremacro"
       ],
       "board": {
-        "at": "2027-01-01T10:21:20Z",
+        "at": "2027-01-01T12:15:59Z",
         "n": 145,
         "first": "0.99072",
         "higher": true,
         "median": "0.89837"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:20Z",
+        "at": "2027-01-01T12:16:00Z",
         "top": [
           {
             "score": "0.98534",
@@ -1148,14 +1148,14 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2027-01-01T10:21:21Z",
+        "at": "2027-01-01T12:16:01Z",
         "n": 138,
         "first": "1.00000",
         "higher": true,
         "median": "0.69451"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:22Z",
+        "at": "2027-01-01T12:16:02Z",
         "top": [
           {
             "score": "1.00000",
@@ -1207,14 +1207,14 @@
         "rmsle"
       ],
       "board": {
-        "at": "2027-01-01T10:21:22Z",
+        "at": "2027-01-01T12:16:03Z",
         "n": 1376,
         "first": "0.32229",
         "higher": false,
         "median": "0.38937"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:23Z",
+        "at": "2027-01-01T12:16:03Z",
         "top": [
           {
             "score": "0.36968",
@@ -1251,7 +1251,7 @@
       "public": 100,
       "daily": 10,
       "final": 5,
-      "teams": 2243,
+      "teams": 2244,
       "teamSize": 10,
       "verified": false,
       "cpu": null,
@@ -1266,14 +1266,14 @@
         "categorizationaccuracy"
       ],
       "board": {
-        "at": "2027-01-01T10:21:24Z",
-        "n": 2243,
+        "at": "2027-01-01T12:16:04Z",
+        "n": 2245,
         "first": "0.96539",
         "higher": true,
         "median": "0.80453"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:25Z",
+        "at": "2027-01-01T12:16:05Z",
         "top": [
           {
             "score": "0.82861",
@@ -1324,14 +1324,14 @@
         "log loss"
       ],
       "board": {
-        "at": "2027-01-01T10:21:25Z",
+        "at": "2027-01-01T12:16:06Z",
         "n": 518,
         "first": "0.79954",
         "higher": false,
         "median": "0.99354"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:26Z",
+        "at": "2027-01-01T12:16:07Z",
         "top": [
           {
             "score": "0.81918",
@@ -1368,7 +1368,7 @@
       "public": null,
       "daily": 5,
       "final": null,
-      "teams": 1854,
+      "teams": 1855,
       "teamSize": 5,
       "verified": true,
       "cpu": null,
@@ -1400,7 +1400,7 @@
       "public": 100,
       "daily": 10,
       "final": 1,
-      "teams": 3873,
+      "teams": 3875,
       "teamSize": 5,
       "verified": true,
       "cpu": null,
@@ -1417,29 +1417,29 @@
         "custom metric"
       ],
       "board": {
-        "at": "2027-01-01T10:21:27Z",
-        "n": 3873,
+        "at": "2027-01-01T12:16:08Z",
+        "n": 3875,
         "first": "22.0204661188",
         "higher": false,
         "median": "22.1632579969"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:28Z",
+        "at": "2027-01-01T12:16:09Z",
         "top": [
           {
-            "score": "22.0412575517",
-            "path": "/code/alessandrodaldossi/a-few-hints-from-1000-square-packings",
-            "title": "A Few Hints from 1000 Square Packings"
-          },
-          {
-            "score": "22.0412575563",
+            "score": "22.0412575461",
             "path": "/code/goodpjw2008/squares-in-squares-hopper-records-lb-22-04126",
             "title": "Squares in Squares | Hopper Records | LB 22.04126"
           },
           {
-            "score": "22.0412586235",
-            "path": "/code/jonathan1506/170-top-4-4-22-04126-fault-dp-fq-stretch",
-            "title": "#170 | Top 4.4% | 22.04126 | Fault DP, FQ, Stretch"
+            "score": "22.0412575500",
+            "path": "/code/jonathan1506/177-top-4-6-22-04126-fault-dp-fq-stretch",
+            "title": "#177 | Top 4.6% | 22.04126 | Fault DP, FQ, Stretch"
+          },
+          {
+            "score": "22.0412575517",
+            "path": "/code/prvsiyan/a-square-deal-research-to-verified-packings",
+            "title": "A Square Deal | Research to Verified Packings"
           }
         ]
       }
@@ -1461,7 +1461,7 @@
       "public": null,
       "daily": 5,
       "final": 2,
-      "teams": 1302,
+      "teams": 1303,
       "teamSize": 5,
       "verified": false,
       "cpu": null,
@@ -1476,27 +1476,27 @@
         "custom metric"
       ],
       "board": {
-        "at": "2027-01-01T10:21:28Z",
-        "n": 1302,
-        "first": "1307.4",
+        "at": "2027-01-01T12:16:09Z",
+        "n": 1303,
+        "first": "1294.4",
         "higher": true,
-        "median": "689.9"
+        "median": "689.7"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:29Z",
+        "at": "2027-01-01T12:16:10Z",
         "top": [
           {
-            "score": "907.0",
+            "score": "910.2",
             "path": "/code/ryuenk/ptcg-lb-1053-agent-ladder-eda-win-prob-model",
             "title": "PTCG | LB 1053 Agent + Ladder EDA + Win-Prob Model"
           },
           {
-            "score": "870.7",
+            "score": "865.9",
             "path": "/code/busyaprime/lb-1074-1-same-agent-as-public-1-better-deck",
             "title": "LB 1074.1 · Same Agent as Public #1, Better Deck"
           },
           {
-            "score": "858.7",
+            "score": "858.1",
             "path": "/code/mansiaggarwal88/ptcg-ladder-to-arena-which-top-deck-wins-lb-928",
             "title": "PTCG Ladder to Arena: Which Top Deck Wins | LB 928"
           }
@@ -1520,7 +1520,7 @@
       "public": 20,
       "daily": 10,
       "final": 2,
-      "teams": 99,
+      "teams": 122,
       "teamSize": 3,
       "verified": false,
       "cpu": null,
@@ -1529,34 +1529,34 @@
         "id": "SWAG"
       },
       "tags": [
-        "tabular",
         "beginner",
+        "tabular",
         "mcrmse"
       ],
       "board": {
-        "at": "2027-01-01T10:21:30Z",
-        "n": 100,
-        "first": "92.97",
+        "at": "2027-01-01T12:16:11Z",
+        "n": 122,
+        "first": "92.59",
         "higher": false,
-        "median": "94.10"
+        "median": "93.99"
       },
       "notebooks": {
-        "at": "2027-01-01T10:21:30Z",
+        "at": "2027-01-01T12:16:12Z",
         "top": [
           {
-            "score": "93.28",
-            "path": "/code/kozykappa/happy-new-year-2027-lb-93-28-neural-blend",
-            "title": "🎆 Happy New Year 2027 | LB 93.28 | Neural Blend"
+            "score": "92.71",
+            "path": "/code/omralinovtllama/rental-price-deep-eda-strongest-baselines",
+            "title": "Rental Price | Deep EDA + Strongest Baselines"
           },
           {
-            "score": "93.29",
+            "score": "93.25",
             "path": "/code/helloromiro/s7e1-interactive-oof-blend-lab-10-city-maps",
             "title": "S7E1 | Interactive OOF Blend Lab + 10 City Maps"
           },
           {
-            "score": "93.42",
-            "path": "/code/goodpjw2008/s7e1-power-loss-gbdt-two-domain-nn-lb-93-42",
-            "title": "S7E1 | Power-Loss GBDT + Two-Domain NN | LB 93.42"
+            "score": "93.27",
+            "path": "/code/najiama/high-scoring-oof-test-preds",
+            "title": "High-Scoring OOF & Test Preds 🚀"
           }
         ]
       }
@@ -1578,7 +1578,7 @@
       "public": null,
       "daily": 1,
       "final": null,
-      "teams": 721,
+      "teams": 724,
       "teamSize": 5,
       "verified": true,
       "cpu": null,
